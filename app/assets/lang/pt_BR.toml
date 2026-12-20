@@ -1,0 +1,315 @@
+[ejs.landing]
+updateAvailableTooltip = "Atualização disponível"
+usernamePlaceholder = "Jogador"
+usernameEditButton = "Editar"
+settingsTooltip = "Configurações"
+serverStatus = "SERVIDOR"
+serverStatusPlaceholder = "OFFLINE"
+mojangStatus = "STATUS DA MOJANG"
+mojangStatusTooltipTitle = "Serviços"
+mojangStatusNETitle = "Não&nbsp;essenciais"
+newsButton = "NOVIDADES"
+launchButton = "JOGAR"
+launchButtonPlaceholder = "&#8226; Nenhum servidor selecionado"
+launchDetails = "Aguarde.."
+newsNavigationStatus = "{currentPage} de {totalPages}"
+newsErrorLoadSpan = "Buscando novidades.."
+newsErrorFailedSpan = "Não foi possível carregar as novidades"
+newsErrorRetryButton = "Tentar de novo"
+newsErrorNoneSpan = "Sem novidades"
+
+[ejs.login]
+loginCancelText = "Cancelar"
+loginSubheader = "CONTA PIRATA (NICK)"
+loginEmailError = "* Nick inválido"
+loginEmailPlaceholder = "SEU NICK"
+loginPasswordError = "* Obrigatório"
+loginPasswordPlaceholder = "SENHA"
+loginForgotPasswordText = "esqueceu a senha?"
+loginRememberMeText = "lembrar?"
+loginButtonText = "ENTRAR"
+loginNeedAccountText = "Comprar o Minecraft original"
+loginPasswordDisclaimer1 = "Use de 3 a 16 caracteres: letras, números e _. No servidor você cria sua senha com /register."
+loginPasswordDisclaimer2 = "{appName} não é afiliado à Mojang AB."
+
+[ejs.loginOptions]
+loginOptionsTitle = "Como você quer entrar?"
+loginWithMicrosoft = "Conta original (Microsoft)"
+loginWithMojang = "Conta pirata (só o nick)"
+cancelButton = "Cancelar"
+
+[ejs.overlay]
+serverSelectHeader = "Servidores disponíveis"
+serverSelectConfirm = "Selecionar"
+serverSelectCancel = "Cancelar"
+accountSelectHeader = "Escolha uma conta"
+accountSelectConfirm = "Selecionar"
+accountSelectCancel = "Cancelar"
+
+[ejs.settings]
+navHeaderText = "Configurações"
+navAccount = "Conta"
+navMinecraft = "Minecraft"
+navMods = "Mods"
+navJava = "Java"
+navLauncher = "Launcher"
+navAbout = "Sobre"
+navUpdates = "Atualizações"
+navDone = "Pronto"
+tabAccountHeaderText = "Contas"
+tabAccountHeaderDesc = "Adicione contas novas ou gerencie as que já existem."
+microsoftAccount = "Original (Microsoft)"
+addMicrosoftAccount = "+ Adicionar conta original"
+mojangAccount = "Pirata"
+addMojangAccount = "+ Adicionar conta pirata"
+minecraftTabHeaderText = "Minecraft"
+minecraftTabHeaderDesc = "Opções ao abrir o jogo."
+gameResolutionTitle = "Resolução do jogo"
+launchFullscreenTitle = "Abrir em tela cheia."
+autoConnectTitle = "Entrar no servidor automaticamente ao abrir o jogo."
+launchDetachedTitle = "Abrir o jogo separado do launcher."
+launchDetachedDesc = "Se não estiver separado, fechar o launcher também fecha o jogo."
+tabModsHeaderText = "Mods"
+tabModsHeaderDesc = "Ligue ou desligue mods."
+switchServerButton = "Trocar"
+requiredMods = "Mods obrigatórios"
+optionalMods = "Mods opcionais"
+dropinMods = "Mods extras"
+addMods = "Adicionar mods"
+dropinRefreshNote = "(F5 para atualizar)"
+shaderpacks = "Shaders"
+shaderpackDesc = "Ligue ou desligue shaders. Shaders só rodam bem em PCs fortes. Você pode adicionar os seus aqui."
+selectShaderpack = "Escolher shader"
+tabJavaHeaderText = "Java"
+tabJavaHeaderDesc = "Configuração do Java (avançado)."
+memoryTitle = "Memória"
+maxRAM = "RAM máxima"
+minRAM = "RAM mínima"
+memoryDesc = "Recomendado: pelo menos 4 GB para o modpack. Colocar mínimo e máximo iguais pode reduzir travadas."
+memoryTotalTitle = "Total"
+memoryAvailableTitle = "Disponível"
+javaExecutableTitle = "Executável do Java"
+javaExecSelDialogTitle = "Escolher executável do Java"
+javaExecSelButtonText = "Escolher arquivo"
+javaExecDesc = "O Java é verificado antes de abrir o jogo."
+javaPathDesc = "O caminho deve terminar em <strong>{pathSuffix}</strong>."
+jvmOptsTitle = "Opções extras da JVM"
+jvmOptsDesc = "Opções passadas para a JVM. Não coloque <em>-Xms</em> nem <em>-Xmx</em>."
+launcherTabHeaderText = "Launcher"
+launcherTabHeaderDesc = "Opções do próprio launcher."
+allowPrereleaseTitle = "Permitir versões de teste."
+allowPrereleaseDesc = "Versões de teste trazem novidades que ainda podem ter problemas."
+dataDirectoryTitle = "Pasta de dados"
+selectDataDirectory = "Escolher pasta de dados"
+chooseFolder = "Escolher pasta"
+dataDirectoryDesc = "Os arquivos do jogo e o Java ficam nesta pasta.<br>Prints e mundos ficam na pasta da instância do servidor."
+aboutTabHeaderText = "Sobre"
+aboutTabHeaderDesc = "Versão atual e notas de atualização."
+aboutTitle = "{appName}"
+stableRelease = "Versão estável"
+versionText = "Versão "
+sourceGithub = "Código (GitHub)"
+support = "Suporte"
+devToolsConsole = "Console (DevTools)"
+releaseNotes = "Notas da versão"
+changelog = "Mudanças"
+noReleaseNotes = "Sem notas da versão"
+viewReleaseNotes = "Ver notas no GitHub"
+launcherUpdatesHeaderText = "Atualizações do launcher"
+launcherUpdatesHeaderDesc = "Baixe e instale atualizações do launcher."
+checkForUpdates = "Procurar atualizações"
+whatsNew = "Novidades"
+updateReleaseNotes = "Notas da atualização"
+
+[ejs.waiting]
+waitingText = "Aguardando a Microsoft.."
+
+[ejs.welcome]
+continueButton = "CONTINUAR"
+
+[js.discord]
+waiting = "Aguardando o jogo.."
+state = "Servidor: {shortId}"
+
+[js.index]
+microsoftLoginTitle = "Entrar com a Microsoft"
+microsoftLogoutTitle = "Sair da Microsoft"
+
+[js.login]
+login = "ENTRAR"
+loggingIn = "ENTRANDO"
+success = "PRONTO"
+tryAgain = "Tentar de novo"
+
+[js.login.error]
+invalidValue = "* Nick inválido"
+requiredValue = "* Obrigatório"
+
+[js.login.error.unknown]
+title = "Erro desconhecido ao entrar"
+desc = "Aconteceu um erro desconhecido. Veja o console para detalhes."
+
+[js.landing.launch]
+pleaseWait = "Aguarde.."
+failureTitle = "Erro ao abrir o jogo"
+failureText = "Veja o console (CTRL + Shift + i) para detalhes."
+okay = "Ok"
+
+[js.landing.selectedAccount]
+noAccountSelected = "Nenhuma conta selecionada"
+
+[js.landing.selectedServer]
+noSelection = "Nenhum servidor selecionado"
+loading = "Carregando.."
+
+[js.landing.serverStatus]
+server = "SERVIDOR"
+offline = "OFFLINE"
+players = "JOGADORES"
+
+[js.landing.systemScan]
+checking = "Verificando o sistema.."
+noCompatibleJava = "Nenhum Java<br>compatível encontrado"
+installJavaMessage = "Para abrir o Minecraft você precisa do Java {major} de 64 bits. Quer que o launcher instale?"
+installJava = "Instalar Java"
+installJavaManually = "Instalar manualmente"
+javaDownloadPrepare = "Preparando download do Java.."
+javaDownloadFailureTitle = "Erro ao baixar o Java"
+javaDownloadFailureText = "Veja o console (CTRL + Shift + i) para detalhes."
+javaRequired = "O Java é necessário<br>para jogar"
+javaRequiredMessage = 'É preciso ter o Java {major} de 64 bits instalado para jogar. Baixe em <a href="https://adoptium.net/">adoptium.net</a>.'
+javaRequiredDismiss = "Entendi"
+javaRequiredCancel = "Voltar"
+
+[js.landing.downloadJava]
+findJdkFailure = "Não foi possível encontrar o Java para baixar."
+javaDownloadCorruptedError = "O Java baixado veio corrompido. Tente de novo."
+extractingJava = "Extraindo o Java"
+javaInstalled = "Java instalado!"
+
+[js.landing.dlAsync]
+loadingServerInfo = "Carregando informações do servidor.."
+fatalError = "Erro fatal"
+unableToLoadDistributionIndex = "Não foi possível carregar a lista do modpack. Veja o console (CTRL + Shift + i) para detalhes."
+pleaseWait = "Aguarde.."
+errorDuringLaunchTitle = "Erro ao abrir o jogo"
+seeConsoleForDetails = "Veja o console (CTRL + Shift + i) para detalhes."
+validatingFileIntegrity = "Verificando arquivos.."
+errorDuringFileVerificationTitle = "Erro ao verificar arquivos"
+downloadingFiles = "Baixando arquivos.."
+errorDuringFileDownloadTitle = "Erro ao baixar arquivos"
+preparingToLaunch = "Preparando para abrir.."
+launchingGame = "Abrindo o jogo.."
+launchWrapperNotDownloaded = "Um arquivo principal não foi baixado direito, então o jogo não pode abrir.<br><br>Desligue o antivírus por um momento e tente de novo."
+doneEnjoyServer = "Pronto. Bom jogo!"
+checkConsoleForDetails = "Veja o console (CTRL + Shift + i) para detalhes."
+
+[js.landing.news]
+checking = "Buscando novidades"
+
+[js.landing.discord]
+loading = "Carregando o jogo.."
+joining = "Entrando no Atlas!"
+joined = "Jogando no Cobblemon Atlas!"
+
+[js.overlay]
+dismiss = "Fechar"
+
+[js.settings.fileSelectors]
+executables = "Executáveis"
+allFiles = "Todos os arquivos"
+
+[js.settings.mstfLogin]
+errorTitle = "Algo deu errado"
+errorMessage = "O login da Microsoft falhou. Tente de novo."
+okButton = "OK"
+
+[js.settings.mstfLogout]
+errorTitle = "Algo deu errado"
+errorMessage = "Não foi possível sair da conta Microsoft. Tente de novo."
+okButton = "OK"
+
+[js.settings.authAccountSelect]
+selectButton = "Usar esta conta"
+selectedButton = "Conta em uso &#10004;"
+
+[js.settings.authAccountLogout]
+lastAccountWarningTitle = "Atenção<br>Esta é sua última conta"
+lastAccountWarningMessage = "Para usar o launcher você precisa de pelo menos uma conta. Depois vai ter que entrar de novo.<br><br>Quer mesmo sair?"
+confirmButton = "Tenho certeza"
+cancelButton = "Cancelar"
+
+[js.settings.authAccountPopulate]
+username = "Nick"
+uuid = "UUID"
+selectAccount = "Usar esta conta"
+selectedAccount = "Conta em uso ✓"
+logout = "Sair"
+
+[js.settings.dropinMods]
+removeButton = "Remover"
+deleteFailedTitle = "Não foi possível apagar<br>o mod {fullName}"
+deleteFailedMessage = "Veja se o arquivo não está em uso e tente de novo."
+failedToggleTitle = "Não foi possível ligar/desligar<br>um ou mais mods"
+okButton = "Ok"
+
+[js.settings.serverListing]
+mainServer = "Servidor principal"
+
+[js.settings.java]
+selectedJava = "Selecionado: Java {version} ({vendor})"
+invalidSelection = "Seleção inválida"
+requiresJava = "Precisa do Java {major} x64."
+availableOptions = "Opções disponíveis de Java {major}"
+
+[js.settings.about]
+preReleaseTitle = "Versão de teste"
+stableReleaseTitle = "Versão estável"
+releaseNotesFailed = "Não foi possível carregar as notas da versão."
+
+[js.settings.updates]
+newReleaseTitle = "Nova versão disponível"
+newPreReleaseTitle = "Nova versão de teste disponível"
+downloadingButton = "Baixando.."
+downloadButton = 'Baixar do GitHub<span style="font-size: 10px;color: gray;text-shadow: none !important;">Feche o launcher e rode o instalador.</span>'
+latestVersionTitle = "Você está na versão mais nova"
+checkForUpdatesButton = "Procurar atualizações"
+checkingForUpdatesButton = "Procurando atualizações.."
+
+[js.settings.msftLogin]
+errorTitle = "O login da Microsoft falhou"
+errorMessage = "Não conseguimos autenticar sua conta Microsoft. Tente de novo."
+okButton = "OK"
+
+[js.uibinder.startup]
+fatalErrorTitle = "Erro fatal: lista do modpack indisponível"
+fatalErrorMessage = "Não foi possível baixar a lista do modpack e não há cópia salva. Confira sua internet e abra o launcher de novo."
+closeButton = "Fechar"
+
+[js.uibinder.validateAccount]
+failedMessageTitle = "Não foi possível renovar o login"
+failedMessage = "Não conseguimos renovar o login de <strong>{account}</strong>. Escolha outra conta ou entre de novo."
+failedMessageSelectAnotherAccount = "Não conseguimos renovar o login de <strong>{account}</strong>. Entre de novo."
+loginButton = "Entrar"
+selectAnotherAccountButton = "Escolher outra conta"
+
+[js.uicore.autoUpdate]
+checkingForUpdateButton = "Procurando atualizações..."
+installNowButton = "Instalar agora"
+checkForUpdatesButton = "Procurar atualizações"
+
+[js.auth.microsoft.error]
+noProfileTitle = "Erro ao entrar:<br>Perfil não criado"
+noProfileDesc = "Sua conta Microsoft ainda não tem perfil de Minecraft. Crie o perfil em <a href=\"https://minecraft.net/\">Minecraft.net</a>. Se não tem o jogo, entre como pirata."
+noXboxAccountTitle = "Erro ao entrar:<br>Sem conta Xbox"
+noXboxAccountDesc = "Sua conta Microsoft não tem uma conta Xbox ligada."
+xblBannedTitle = "Erro ao entrar:<br>Xbox Live indisponível"
+xblBannedDesc = "Sua conta Microsoft é de um país onde o Xbox Live não está disponível."
+under18Title = "Erro ao entrar:<br>Precisa de autorização dos pais"
+under18Desc = "Contas de menores de 18 anos precisam ser adicionadas a uma Família por um adulto."
+unknownTitle = "Erro desconhecido ao entrar"
+unknownDesc = "Aconteceu um erro desconhecido. Veja o console para detalhes."
+
+[js.auth.offline]
+invalidNickTitle = "Nick inválido"
+invalidNickDesc = "Use de 3 a 16 caracteres: letras, números e _."

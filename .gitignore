@@ -1,0 +1,9 @@
+/node_modules/
+/.vs/
+/.vscode/
+/target/
+/logs/
+/dist/
+/modpack-tools/config.json
+/modpack/**/*.jar
+/modpack/**/*.zip
