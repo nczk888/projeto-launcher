@@ -293,16 +293,6 @@
           }
         },
         {
-          "id": "dev.mcpfabric:mcpfabric:1.1.0+1.21.1@jar",
-          "name": "MCP Fabric",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 363208,
-            "url": "https://cdn.modrinth.com/data/eA63YgUh/versions/62WLpiMA/mcpfabric-1.1.0%2B1.21.1.jar",
-            "MD5": "331c49f539dd1e323ee27ac05070361e"
-          }
-        },
-        {
           "id": "generated.fabricmod:mega_showdown:fabric-1.4+1.8.4+1.21.1-release@jar",
           "name": "Mega_showdown",
           "type": "FabricMod",
