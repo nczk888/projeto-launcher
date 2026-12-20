@@ -1,6 +1,11 @@
 {
-  "perfilModrinth": "C:\\Users\\SEU_USUARIO\\AppData\\Roaming\\ModrinthApp\\profiles\\Fabric 1.21.1",
-  "pastasDoPerfil": ["mods"],
-  "nebula": "E:\\MinecraftCobblemonServer\\launcher\\nebula",
-  "java": "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.13.11-hotspot\\bin\\java.exe"
+    "perfilModrinth":  "C:\\Users\\SEU_USUARIO\\AppData\\Roaming\\ModrinthApp\\profiles\\Fabric 1.21.1",
+    "pastasDoPerfil":  [
+                           "mods"
+                       ],
+    "nebula":  "E:\\MinecraftCobblemonServer\\launcher\\nebula",
+    "java":  "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.13.11-hotspot\\bin\\java.exe",
+    "excluir":  [
+                    "mcpfabric*"
+                ]
 }

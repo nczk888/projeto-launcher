@@ -15,6 +15,13 @@ $modsDest = Join-Path $server.FullName 'fabricmods\required'
 New-Item -ItemType Directory -Force $modsDest | Out-Null
 Get-ChildItem $modsDest -Filter *.jar | Remove-Item
 Copy-Item (Join-Path $cfg.perfilModrinth 'mods\*.jar') $modsDest
+# Mods que ficam só no seu perfil e não vão para os jogadores (campo "excluir" do config.json).
+foreach ($padrao in @($cfg.excluir | Where-Object { $_ })) {
+    Get-ChildItem $modsDest -Filter *.jar | Where-Object { $_.Name -like $padrao } | ForEach-Object {
+        Write-Host "Fora do modpack: $($_.Name)"
+        Remove-Item $_.FullName
+    }
+}
 Write-Host "Mods copiados: $((Get-ChildItem $modsDest -Filter *.jar).Count)"
 
 foreach ($pasta in $cfg.pastasDoPerfil) {
