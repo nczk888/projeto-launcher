@@ -1,0 +1,358 @@
+{
+  "version": "1.0.0",
+  "servers": [
+    {
+      "id": "Reino-1.21.1",
+      "name": "Reino Cobblemon",
+      "description": "Cobblemon 1.8.4 • Fabric 1.21.1",
+      "icon": "https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/servers/Reino-1.21.1/server-icon.png",
+      "version": "1.0.0",
+      "address": "localhost:25565",
+      "minecraftVersion": "1.21.1",
+      "mainServer": true,
+      "autoconnect": true,
+      "javaOptions": {
+        "supported": ">=21",
+        "suggestedMajor": 21,
+        "ram": {
+          "recommended": 6144,
+          "minimum": 4096
+        }
+      },
+      "modules": [
+        {
+          "id": "net.fabricmc:fabric-loader:0.20.1",
+          "name": "Fabric (fabric-loader)",
+          "type": "Fabric",
+          "artifact": {
+            "size": 1988880,
+            "MD5": "2e3dc8eebfde75fc8078c931090cd46f",
+            "url": "https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/repo/lib/net/fabricmc/fabric-loader/0.20.1/fabric-loader-0.20.1.jar"
+          },
+          "subModules": [
+            {
+              "id": "1.21.1-fabric-0.20.1",
+              "name": "Fabric (version.json)",
+              "type": "VersionManifest",
+              "artifact": {
+                "size": 2922,
+                "MD5": "65772e90f100146b8125d36e6567b806",
+                "url": "https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/repo/versions/1.21.1-fabric-0.20.1/1.21.1-fabric-0.20.1.json"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm:9.10.1",
+              "name": "Fabric (asm)",
+              "type": "Library",
+              "artifact": {
+                "size": 126151,
+                "MD5": "9cb72080438acf27f2607002e1444a7b",
+                "url": "https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/repo/lib/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-analysis:9.10.1",
+              "name": "Fabric (asm-analysis)",
+              "type": "Library",
+              "artifact": {
+                "size": 35140,
+                "MD5": "6dd9011ec87f65e4b2e14e938c4118e4",
+                "url": "https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/repo/lib/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-commons:9.10.1",
+              "name": "Fabric (asm-commons)",
+              "type": "Library",
+              "artifact": {
+                "size": 74840,
+                "MD5": "8eee0b1bdd046baf472eb83dd5e6bb44",
+                "url": "https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/repo/lib/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-tree:9.10.1",
+              "name": "Fabric (asm-tree)",
+              "type": "Library",
+              "artifact": {
+                "size": 51958,
+                "MD5": "62541e1dc62331408ef31317555bf4fa",
+                "url": "https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/repo/lib/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-util:9.10.1",
+              "name": "Fabric (asm-util)",
+              "type": "Library",
+              "artifact": {
+                "size": 95628,
+                "MD5": "d0892ecb209867805e7d2418e5dc6c42",
+                "url": "https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/repo/lib/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7",
+              "name": "Fabric (sponge-mixin)",
+              "type": "Library",
+              "artifact": {
+                "size": 1551593,
+                "MD5": "5fd69fb11801c52d88a854ffe05eb839",
+                "url": "https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/repo/lib/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:intermediary:1.21.1",
+              "name": "Fabric (intermediary)",
+              "type": "Library",
+              "artifact": {
+                "size": 657725,
+                "MD5": "850be48a3406b9efdf8e64b1c2db97f8",
+                "url": "https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/repo/lib/net/fabricmc/intermediary/1.21.1/intermediary-1.21.1.jar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "io.wispforest:accessories:1.1.0-beta.54+1.21.1@jar",
+          "name": "Accessories",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1103673,
+            "url": "https://cdn.modrinth.com/data/jtmvUHXj/versions/YZ9RWTNl/accessories-fabric-1.1.0-beta.54%2B1.21.1.jar",
+            "MD5": "6dc66c76438b7f1715fe4260abb463b0"
+          }
+        },
+        {
+          "id": "dev.architectury.utils:architectury:13.0.12@jar",
+          "name": "Architectury",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 600949,
+            "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/WklfM1A0/architectury-13.0.12-fabric.jar",
+            "MD5": "18266a7d285cf37bc0a78f1f9c043d85"
+          }
+        },
+        {
+          "id": "com.necro.asymmetric.battles:asymmetricbattles:1.5.6+1.21.1@jar",
+          "name": "Asymmetric Battles API",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1415526,
+            "url": "https://cdn.modrinth.com/data/sI88vVWl/versions/vOMETpIt/asymmetricbattles-fabric-1.5.6%2B1.21.1.jar",
+            "MD5": "9b5231aa516cc849170c149190838658"
+          }
+        },
+        {
+          "id": "generated.fabricmod:z_atm_x_msd:5.0@jar",
+          "name": "Cobblemon: AllTheMons x Mega Showdown",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 7745957,
+            "url": "https://cdn.modrinth.com/data/odZZdRCE/versions/qCn31XSy/ATM%20x%20MSD%20%5Bv5.0%5D.jar",
+            "MD5": "152cb03182fc2b0c67ce9b0b5a47af17"
+          }
+        },
+        {
+          "id": "fr.harmex:cobbledollars:2.0.0+Beta-6.1+1.21.1@jar",
+          "name": "CobbleDollars",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 500815,
+            "url": "https://cdn.modrinth.com/data/s7N7AsqL/versions/NQdxKsW7/CobbleDollars-fabric-2.0.0%2BBeta-6.1%2B1.21.1.jar",
+            "MD5": "2753484b291bb6f5a5b284cd7d97b934"
+          }
+        },
+        {
+          "id": "com.cobblemon.mod:cobblemon:1.8.4+1.21.1@jar",
+          "name": "Cobblemon",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 139966403,
+            "url": "https://cdn.modrinth.com/data/MdwFAVRL/versions/PdOzYHKU/Cobblemon-fabric-1.8.4%2B1.21.1.jar",
+            "MD5": "717372480c2254cddc8b5a031ec4e7fa"
+          }
+        },
+        {
+          "id": "dev.matthiesen:cobblemon_move_tutor:1.7.0@jar",
+          "name": "Cobblemon Move Tutor",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 246938,
+            "url": "https://cdn.modrinth.com/data/1AYwVfn9/versions/1eRbeQwl/cobblemon-move-tutor-fabric-1.7.0.jar",
+            "MD5": "35ebd55169922f2d50be69e835cb4880"
+          }
+        },
+        {
+          "id": "com.fredrickvonburger.trainerpass:battlepass:1.3.5+universal@jar",
+          "name": "Cobblemon Trainer Pass",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 774197,
+            "url": "https://cdn.modrinth.com/data/Zly5Pzt2/versions/plwu7Uky/Cobblemon-Trainer-Pass-Universal-1.3.5%2Buniversal.jar",
+            "MD5": "bd4552f942bb5a028438673a161e0e31"
+          }
+        },
+        {
+          "id": "matheo1712.cobbletrainers:cobblemon-trainers:2.3.0@jar",
+          "name": "Cobblemon Trainers",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 44674250,
+            "url": "https://cdn.modrinth.com/data/khlinTrc/versions/ZkGpmM6l/cobblemon-trainers-2.3.0.jar",
+            "MD5": "df841dff2fde49025a815c1355dfe6a2"
+          }
+        },
+        {
+          "id": "com.necro.raid.dens:cobblemonraiddens:0.14.7+1.21.1@jar",
+          "name": "Cobblemon Raid Dens",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 3125635,
+            "url": "https://cdn.modrinth.com/data/GebWh45l/versions/oXoTfJXD/cobblemonraiddens-fabric-0.14.7%2B1.21.1.jar",
+            "MD5": "2eff7c9de46a881c086ad032e7687b04"
+          }
+        },
+        {
+          "id": "br.nick.servermods:cobblemonservermods:1.18.0@jar",
+          "name": "CobblemonServerMods",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 367598,
+            "url": "https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/servers/Reino-1.21.1/fabricmods/required/cobblemonservermods-1.18.0.jar",
+            "MD5": "e32ae1c3a71243488a4e8c39a59a7c4d"
+          }
+        },
+        {
+          "id": "com.metacontent:cobblenav:2.4.4@jar",
+          "name": "Cobblenav",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1186301,
+            "url": "https://cdn.modrinth.com/data/bI8Nt3uA/versions/iETQy9nS/cobblenav-fabric-2.4.4.jar",
+            "MD5": "53bb60a1d5ae60962896aa88a73da877"
+          }
+        },
+        {
+          "id": "generated.fabricmod:fabric-api:0.116.19+1.21.1@jar",
+          "name": "Fabric API",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2453994,
+            "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
+            "MD5": "54f138fda83786e654de61c83a96ff8c"
+          }
+        },
+        {
+          "id": "generated.fabricmod:fabric-language-kotlin:1.14.4+kotlin.2.5.0@jar",
+          "name": "Fabric Language Kotlin",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 8344584,
+            "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+            "MD5": "0a699de3d7d3314b1d7362c6224a8bc0"
+          }
+        },
+        {
+          "id": "fuzs.forgeconfigapiport.fabric.impl:forgeconfigapiport:21.1.6@jar",
+          "name": "Forge Config API Port",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 633065,
+            "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/N5qzq0XV/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+            "MD5": "eba1a7f9d9976e983a2b9eb5e915e087"
+          }
+        },
+        {
+          "id": "software.bernie:geckolib:4.9.6@jar",
+          "name": "GeckoLib 4",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 669054,
+            "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar",
+            "MD5": "9b5f2f398b2cd7a69003386b589b62f3"
+          }
+        },
+        {
+          "id": "dev.matthiesen.matthiesen_core.fabric.core:matthiesen_core:2.0.2@jar",
+          "name": "Matthiesen Core",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 662969,
+            "url": "https://cdn.modrinth.com/data/sqEZOmQo/versions/G8RRzn9F/matthiesen-core-fabric-2.0.2.jar",
+            "MD5": "a6a8ae4ba1816cbefb5eb7f2689a3c8b"
+          }
+        },
+        {
+          "id": "dev.mcpfabric:mcpfabric:1.1.0+1.21.1@jar",
+          "name": "MCP Fabric",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 363208,
+            "url": "https://cdn.modrinth.com/data/eA63YgUh/versions/62WLpiMA/mcpfabric-1.1.0%2B1.21.1.jar",
+            "MD5": "331c49f539dd1e323ee27ac05070361e"
+          }
+        },
+        {
+          "id": "generated.fabricmod:mega_showdown:fabric-1.4+1.8.4+1.21.1-release@jar",
+          "name": "Mega_showdown",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 20276173,
+            "url": "https://cdn.modrinth.com/data/SszvX85I/versions/ZyP6pGGc/mega_showdown-fabric-1.4%2B1.8.4%2B1.21.1-release.jar",
+            "MD5": "8166d75d33ab30145463266f611855f7"
+          }
+        },
+        {
+          "id": "com.ourstory.oscobblemon:os_cobblemon_library:1.7.1@jar",
+          "name": "OS Cobblemon Library",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 128396,
+            "url": "https://cdn.modrinth.com/data/8hdkMUPs/versions/sXVuSpGi/os-cobblemon-library-fabric-1.7.1.jar",
+            "MD5": "a822c2912fc61a42dbb05d581c685d37"
+          }
+        },
+        {
+          "id": "io.wispforest:owo:0.12.15.4+1.21@jar",
+          "name": "Oωo",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1183559,
+            "url": "https://cdn.modrinth.com/data/ccKDOlHs/versions/JB1fLQnc/owo-lib-0.12.15.4%2B1.21.jar",
+            "MD5": "3627aee17111e12a8c66928f5d7a3fba"
+          }
+        },
+        {
+          "id": "net.levelscraft7:pokebadges:2.1.2@jar",
+          "name": "PokeBadges",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 437240,
+            "url": "https://cdn.modrinth.com/data/XoK0D7K2/versions/zqNnEOQs/pokebadges-fabric-2.1.2.jar",
+            "MD5": "a25e84e3472dd5b9c2cde186bfaf242f"
+          }
+        },
+        {
+          "id": "dragomordor.simpletms:simpletms:2.3.3@jar",
+          "name": "SimpleTMs",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 821382,
+            "url": "https://cdn.modrinth.com/data/yFqR0DNc/versions/uWiIETYV/SimpleTMs-fabric-2.3.3.jar",
+            "MD5": "9a9d474ca102e1d04fa89926fa837896"
+          }
+        },
+        {
+          "id": "com.territoria:territoria:1.2.0@jar",
+          "name": "Territoria",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 848836,
+            "url": "https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/servers/Reino-1.21.1/fabricmods/required/territoria-fabric-1.2.0.jar",
+            "MD5": "ee0574677b7d1989cb7a71fa37754a87"
+          }
+        }
+      ]
+    }
+  ]
+}
