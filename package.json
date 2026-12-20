@@ -1,13 +1,13 @@
 {
-  "name": "atlaslauncher",
+  "name": "reinolauncher",
   "version": "1.0.0",
-  "productName": "Cobblemon Atlas",
-  "description": "Launcher do Cobblemon Atlas",
+  "productName": "Reino Cobblemon",
+  "description": "Launcher do Reino Cobblemon",
   "author": "Nicolas",
   "license": "UNLICENSED",
-  "homepage": "https://github.com/nczk888/atlas-launcher",
+  "homepage": "https://github.com/nczk888/reino-launcher",
   "bugs": {
-    "url": "https://github.com/nczk888/atlas-launcher/issues"
+    "url": "https://github.com/nczk888/reino-launcher/issues"
   },
   "private": true,
   "main": "index.js",
@@ -47,6 +47,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/nczk888/atlas-launcher.git"
+    "url": "git+https://github.com/nczk888/reino-launcher.git"
   }
 }

@@ -1,0 +1,23 @@
+{
+  "$schema": "file:///E:/MinecraftCobblemonServer/launcher/atlas-launcher/modpack/schemas/ServerMetaSchema.schema.json",
+  "meta": {
+    "version": "1.0.0",
+    "name": "Reino Cobblemon",
+    "description": "Cobblemon 1.8.4 • Fabric 1.21.1",
+    "address": "localhost:25565",
+    "mainServer": true,
+    "autoconnect": true,
+    "javaOptions": {
+      "supported": ">=21",
+      "suggestedMajor": 21,
+      "ram": {
+        "recommended": 6144,
+        "minimum": 4096
+      }
+    }
+  },
+  "fabric": {
+    "version": "0.20.1"
+  },
+  "untrackedFiles": []
+}

@@ -1,7 +1,7 @@
-# Textos do Cobblemon Atlas
+# Textos do Reino Cobblemon
 
 [ejs.app]
-title = "Cobblemon Atlas"
+title = "Reino Cobblemon"
 
 [ejs.landing]
 mediaGitHubURL = "#"
@@ -11,10 +11,10 @@ mediaYouTubeURL = "#"
 mediaDiscordURL = "#"
 
 [ejs.settings]
-sourceGithubLink = "https://github.com/nczk888/atlas-launcher"
-supportLink = "https://github.com/nczk888/atlas-launcher/issues"
+sourceGithubLink = "https://github.com/nczk888/reino-launcher"
+supportLink = "https://github.com/nczk888/reino-launcher/issues"
 
 [ejs.welcome]
-welcomeHeader = "BEM-VINDO AO COBBLEMON ATLAS"
+welcomeHeader = "BEM-VINDO AO REINO COBBLEMON"
 welcomeDescription = "Capture, treine e enfrente os 8 líderes de ginásio para liberar o nível 100 e o ranked. Monte sua cidade com os amigos, complete a Pokédex e encare a Torre de Batalha. O launcher baixa e atualiza o modpack sozinho, é só entrar e jogar."
 welcomeDescCTA = "Faltam poucos cliques para começar sua jornada."
