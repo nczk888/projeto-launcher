@@ -203,6 +203,16 @@
           }
         },
         {
+          "id": "us.timinc.mc.cobblemon.cobblemonlinkie:cobblemon_linkie:1.8.4-fabric-1.1.0@jar",
+          "name": "Cobblemon Linkie",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 37012,
+            "url": "https://cdn.modrinth.com/data/CJd9sbE5/versions/G9H1ry52/cobblemonlinkie-fabric-1.8.4-1.1.0.jar",
+            "MD5": "2caa048cf6bf5e3065119a3a593f7758"
+          }
+        },
+        {
           "id": "com.necro.raid.dens:cobblemonraiddens:0.14.7+1.21.1@jar",
           "name": "Cobblemon Raid Dens",
           "type": "FabricMod",
@@ -350,6 +360,16 @@
             "size": 848836,
             "url": "https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/servers/Reino-1.21.1/fabricmods/required/territoria-fabric-1.2.0.jar",
             "MD5": "ee0574677b7d1989cb7a71fa37754a87"
+          }
+        },
+        {
+          "id": "us.timinc.mc.cobblemon.timcore:tim_core:1.8.4-fabric-1.38.1@jar",
+          "name": "Tim Core",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 345303,
+            "url": "https://cdn.modrinth.com/data/lVP9aUaY/versions/S7h2evzC/timcore-fabric-1.8.4-1.38.1.jar",
+            "MD5": "6406dbbcc09f5df4d4ee2dcfdd50e8a6"
           }
         }
       ]
