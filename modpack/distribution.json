@@ -237,9 +237,9 @@
           "name": "CobblemonServerMods",
           "type": "FabricMod",
           "artifact": {
-            "size": 426469,
+            "size": 429547,
             "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonservermods-1.20.0.jar",
-            "MD5": "671194e32ea012d1540632a3ad8a4253"
+            "MD5": "02e956960af159e776b794969673b3e4"
           }
         },
         {
