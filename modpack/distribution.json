@@ -2,10 +2,10 @@
   "version": "1.0.0",
   "servers": [
     {
-      "id": "Reino-1.21.1",
-      "name": "Reino Cobblemon",
+      "id": "Projeto-1.21.1",
+      "name": "Projeto Cobblemon",
       "description": "Cobblemon 1.8.4 • Fabric 1.21.1",
-      "icon": "https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/servers/Reino-1.21.1/server-icon.png",
+      "icon": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/server-icon.png",
       "version": "1.0.0",
       "address": "stalling-embrace.tun.ply.gg:57345",
       "minecraftVersion": "1.21.1",
@@ -27,7 +27,7 @@
           "artifact": {
             "size": 1988880,
             "MD5": "2e3dc8eebfde75fc8078c931090cd46f",
-            "url": "https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/repo/lib/net/fabricmc/fabric-loader/0.20.1/fabric-loader-0.20.1.jar"
+            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/repo/lib/net/fabricmc/fabric-loader/0.20.1/fabric-loader-0.20.1.jar"
           },
           "subModules": [
             {
@@ -37,7 +37,7 @@
               "artifact": {
                 "size": 2922,
                 "MD5": "65772e90f100146b8125d36e6567b806",
-                "url": "https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/repo/versions/1.21.1-fabric-0.20.1/1.21.1-fabric-0.20.1.json"
+                "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/repo/versions/1.21.1-fabric-0.20.1/1.21.1-fabric-0.20.1.json"
               }
             },
             {
@@ -47,7 +47,7 @@
               "artifact": {
                 "size": 126151,
                 "MD5": "9cb72080438acf27f2607002e1444a7b",
-                "url": "https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/repo/lib/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar"
+                "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/repo/lib/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar"
               }
             },
             {
@@ -57,7 +57,7 @@
               "artifact": {
                 "size": 35140,
                 "MD5": "6dd9011ec87f65e4b2e14e938c4118e4",
-                "url": "https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/repo/lib/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar"
+                "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/repo/lib/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar"
               }
             },
             {
@@ -67,7 +67,7 @@
               "artifact": {
                 "size": 74840,
                 "MD5": "8eee0b1bdd046baf472eb83dd5e6bb44",
-                "url": "https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/repo/lib/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar"
+                "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/repo/lib/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar"
               }
             },
             {
@@ -77,7 +77,7 @@
               "artifact": {
                 "size": 51958,
                 "MD5": "62541e1dc62331408ef31317555bf4fa",
-                "url": "https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/repo/lib/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar"
+                "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/repo/lib/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar"
               }
             },
             {
@@ -87,7 +87,7 @@
               "artifact": {
                 "size": 95628,
                 "MD5": "d0892ecb209867805e7d2418e5dc6c42",
-                "url": "https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/repo/lib/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar"
+                "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/repo/lib/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar"
               }
             },
             {
@@ -97,7 +97,7 @@
               "artifact": {
                 "size": 1551593,
                 "MD5": "5fd69fb11801c52d88a854ffe05eb839",
-                "url": "https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/repo/lib/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar"
+                "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/repo/lib/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar"
               }
             },
             {
@@ -107,7 +107,7 @@
               "artifact": {
                 "size": 657725,
                 "MD5": "850be48a3406b9efdf8e64b1c2db97f8",
-                "url": "https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/repo/lib/net/fabricmc/intermediary/1.21.1/intermediary-1.21.1.jar"
+                "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/repo/lib/net/fabricmc/intermediary/1.21.1/intermediary-1.21.1.jar"
               }
             }
           ]
@@ -228,7 +228,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 367598,
-            "url": "https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/servers/Reino-1.21.1/fabricmods/required/cobblemonservermods-1.18.0.jar",
+            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonservermods-1.18.0.jar",
             "MD5": "e32ae1c3a71243488a4e8c39a59a7c4d"
           }
         },
@@ -348,7 +348,7 @@
           "type": "FabricMod",
           "artifact": {
             "size": 848836,
-            "url": "https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/servers/Reino-1.21.1/fabricmods/required/territoria-fabric-1.2.0.jar",
+            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/territoria-fabric-1.2.0.jar",
             "MD5": "ee0574677b7d1989cb7a71fa37754a87"
           }
         },
