@@ -1,4 +1,4 @@
-﻿# Atualiza o modpack do Reino Cobblemon para todos os jogadores.
+﻿# Atualiza o modpack do Projeto Cobblemon para todos os jogadores.
 # 1. Copia os mods do seu perfil do Modrinth App para o modpack.
 # 2. Gera a lista nova (distribution.json) com o Nebula.
 # 3. Troca os links pelos do Modrinth e envia tudo pro GitHub.
@@ -8,7 +8,7 @@ $repo = Split-Path $PSScriptRoot -Parent
 $cfg = Get-Content (Join-Path $PSScriptRoot 'config.json') -Raw | ConvertFrom-Json
 $root = Join-Path $repo 'modpack'
 $server = Get-ChildItem (Join-Path $root 'servers') -Directory | Select-Object -First 1
-$baseUrl = 'https://raw.githubusercontent.com/nczk888/reino-launcher/main/modpack/'
+$baseUrl = 'https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/'
 
 Write-Host "Servidor: $($server.Name)"
 $modsDest = Join-Path $server.FullName 'fabricmods\required'
@@ -34,7 +34,7 @@ foreach ($pasta in $cfg.pastasDoPerfil) {
 $env:JAVA_EXECUTABLE = $cfg.java
 $env:ROOT = $root
 $env:BASE_URL = $baseUrl
-$env:HELIOS_DATA_FOLDER = Join-Path $env:APPDATA 'Reino Cobblemon'
+$env:HELIOS_DATA_FOLDER = Join-Path $env:APPDATA 'Projeto Cobblemon'
 Push-Location $cfg.nebula
 node dist/index.js g distro
 Pop-Location

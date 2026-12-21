@@ -26,7 +26,7 @@ for (const m of modules) {
 
 const res = await fetch('https://api.modrinth.com/v2/version_files', {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json', 'User-Agent': 'reino-launcher-modpack-tools' },
+    headers: { 'Content-Type': 'application/json', 'User-Agent': 'projeto-launcher-modpack-tools' },
     body: JSON.stringify({ hashes: [...bySha1.keys()], algorithm: 'sha1' })
 })
 if (!res.ok) throw new Error('Modrinth respondeu ' + res.status)

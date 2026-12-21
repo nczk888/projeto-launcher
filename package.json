@@ -1,13 +1,13 @@
 {
-  "name": "reinolauncher",
-  "version": "1.0.0",
-  "productName": "Reino Cobblemon",
-  "description": "Launcher do Reino Cobblemon",
+  "name": "projetolauncher",
+  "version": "1.1.0",
+  "productName": "Projeto Cobblemon",
+  "description": "Launcher do Projeto Cobblemon",
   "author": "Nicolas",
   "license": "UNLICENSED",
-  "homepage": "https://github.com/nczk888/reino-launcher",
+  "homepage": "https://github.com/nczk888/projeto-launcher",
   "bugs": {
-    "url": "https://github.com/nczk888/reino-launcher/issues"
+    "url": "https://github.com/nczk888/projeto-launcher/issues"
   },
   "private": true,
   "main": "index.js",
@@ -47,6 +47,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/nczk888/reino-launcher.git"
+    "url": "git+https://github.com/nczk888/projeto-launcher.git"
   }
 }

@@ -1,8 +1,8 @@
-appId: 'br.reino.launcher'
-productName: 'Reino Cobblemon'
-artifactName: 'ReinoCobblemon-setup-${version}.${ext}'
+appId: 'br.projeto.launcher'
+productName: 'Projeto Cobblemon'
+artifactName: 'ProjetoCobblemon-setup-${version}.${ext}'
 
-copyright: 'Reino Cobblemon. Baseado no Helios Launcher (MIT) de Daniel Scalzi'
+copyright: 'Projeto Cobblemon. Baseado no Helios Launcher (MIT) de Daniel Scalzi'
 
 asar: true
 compression: 'maximum'
@@ -40,7 +40,7 @@ mac:
 linux: 
   target: 'AppImage'
   maintainer: 'Nicolas'
-  vendor: 'Reino Cobblemon'
+  vendor: 'Projeto Cobblemon'
   synopsis: 'Modded Minecraft Launcher'
   description: 'Custom launcher which allows users to join modded servers. All mods, configurations, and updates are handled automatically.'
   category: 'Game'
@@ -49,7 +49,7 @@ linux:
 publish:
   provider: github
   owner: nczk888
-  repo: reino-launcher
+  repo: projeto-launcher
 
 directories:
   buildResources: 'build'

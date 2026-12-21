@@ -2,7 +2,7 @@
   "$schema": "file:///E:/MinecraftCobblemonServer/launcher/atlas-launcher/modpack/schemas/ServerMetaSchema.schema.json",
   "meta": {
     "version": "1.0.0",
-    "name": "Reino Cobblemon",
+    "name": "Projeto Cobblemon",
     "description": "Cobblemon 1.8.4 • Fabric 1.21.1",
     "address": "stalling-embrace.tun.ply.gg:57345",
     "mainServer": true,

@@ -209,8 +209,8 @@ checking = "Buscando novidades"
 
 [js.landing.discord]
 loading = "Carregando o jogo.."
-joining = "Entrando no Reino!"
-joined = "Jogando no Reino Cobblemon!"
+joining = "Entrando no Projeto!"
+joined = "Jogando no Projeto Cobblemon!"
 
 [js.overlay]
 dismiss = "Fechar"
