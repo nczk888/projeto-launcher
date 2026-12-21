@@ -4,7 +4,7 @@
     "version": "1.0.0",
     "name": "Reino Cobblemon",
     "description": "Cobblemon 1.8.4 • Fabric 1.21.1",
-    "address": "localhost:25565",
+    "address": "stalling-embrace.tun.ply.gg:57345",
     "mainServer": true,
     "autoconnect": true,
     "javaOptions": {
