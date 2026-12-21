@@ -163,6 +163,16 @@
           }
         },
         {
+          "id": "io.github.stainlessstasis:cobblemon_spawn_alerts:1.13.2@jar",
+          "name": "Cobblemon Spawn Alerts",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2966173,
+            "url": "https://cdn.modrinth.com/data/pb6jwG0t/versions/NiZhIsOt/cobblemon_spawn_alerts-fabric-1.13.2.jar",
+            "MD5": "b6cd4f4b4c4af325c965dc083d5874b2"
+          }
+        },
+        {
           "id": "com.cobblemon.mod:cobblemon:1.8.4+1.21.1@jar",
           "name": "Cobblemon",
           "type": "FabricMod",
@@ -203,6 +213,16 @@
           }
         },
         {
+          "id": "dev.cudzer:cobblemonalphas:1.4.1@jar",
+          "name": "CobblemonAlphas",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 510732,
+            "url": "https://cdn.modrinth.com/data/QnWyhFGf/versions/wVSPSTdd/cobblemonalphas-1.4.1.jar",
+            "MD5": "070a810976147453fb9eb57d1facd811"
+          }
+        },
+        {
           "id": "us.timinc.mc.cobblemon.cobblemonlinkie:cobblemon_linkie:1.8.4-fabric-1.1.0@jar",
           "name": "Cobblemon Linkie",
           "type": "FabricMod",
@@ -223,13 +243,13 @@
           }
         },
         {
-          "id": "br.nick.servermods:cobblemonservermods:1.18.0@jar",
+          "id": "br.nick.servermods:cobblemonservermods:1.19.0@jar",
           "name": "CobblemonServerMods",
           "type": "FabricMod",
           "artifact": {
-            "size": 367598,
-            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonservermods-1.18.0.jar",
-            "MD5": "e32ae1c3a71243488a4e8c39a59a7c4d"
+            "size": 369500,
+            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonservermods-1.19.0.jar",
+            "MD5": "f5607b6c0d711add2f44a3f1db973c42"
           }
         },
         {
@@ -240,6 +260,36 @@
             "size": 1186301,
             "url": "https://cdn.modrinth.com/data/bI8Nt3uA/versions/iETQy9nS/cobblenav-fabric-2.4.4.jar",
             "MD5": "53bb60a1d5ae60962896aa88a73da877"
+          }
+        },
+        {
+          "id": "com.cobeffectiveness:cobeffectiveness:0.4.0-beta.1@jar",
+          "name": "Cobblemon Effectiveness",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 181821,
+            "url": "https://cdn.modrinth.com/data/mCT9ubLg/versions/d5ZRSYSV/cobeffectiveness-fabric-0.4.0-beta.1.jar",
+            "MD5": "adccec6226eefba246fa3ef08327c7ca"
+          }
+        },
+        {
+          "id": "net.tysontheember:emberstextapi:3.0.5@jar",
+          "name": "Ember's Text API",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2015793,
+            "url": "https://cdn.modrinth.com/data/OVSg4uGN/versions/O2sEvpan/emberstextapi-fabric-1.21.1-3.0.5.jar",
+            "MD5": "dca5903b2dd62748a6b0aab4e0b45940"
+          }
+        },
+        {
+          "id": "generated.fabricmod:mr_extra_moveanimscobblemon:1.7v1.0.2@jar",
+          "name": "Extra Move Animations (Cobblemon)",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 584731,
+            "url": "https://cdn.modrinth.com/data/jYnliKOv/versions/XQZtyZyc/extra-move-anims-cobblemon-1.7v1.0.2.jar",
+            "MD5": "f6db659fcf908169c4d9aac01cef09fc"
           }
         },
         {
