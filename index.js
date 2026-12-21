@@ -104,9 +104,22 @@ ipcMain.handle(SHELL_OPCODE.TRASH_ITEM, async (event, ...args) => {
     }
 })
 
-// Disable hardware acceleration.
-// https://electronjs.org/docs/tutorial/offscreen-rendering
-app.disableHardwareAcceleration()
+// Projeto Cobblemon: a aceleração de GPU fica ligada (o Helios a desligava e a interface ficava travada).
+// Quem tiver problema de vídeo pode abrir com --disable-gpu.
+if(process.argv.includes('--disable-gpu')) app.disableHardwareAcceleration()
+
+// Uma janela só: um segundo clique no atalho traz de volta a janela que já está aberta.
+if(!app.requestSingleInstanceLock()) {
+    app.quit()
+} else {
+    app.on('second-instance', () => {
+        if(win) {
+            if(win.isMinimized()) win.restore()
+            win.show()
+            win.focus()
+        }
+    })
+}
 
 
 const REDIRECT_URI_PREFIX = 'https://login.microsoftonline.com/common/oauth2/nativeclient?'
@@ -225,8 +238,10 @@ let win
 function createWindow() {
 
     win = new BrowserWindow({
-        width: 980,
-        height: 552,
+        width: 1280,
+        height: 720,
+        minWidth: 980,
+        minHeight: 552,
         icon: getPlatformIcon('SealCircle'),
         frame: false,
         webPreferences: {
