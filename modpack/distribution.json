@@ -163,16 +163,6 @@
           }
         },
         {
-          "id": "io.github.stainlessstasis:cobblemon_spawn_alerts:1.13.2@jar",
-          "name": "Cobblemon Spawn Alerts",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 2966173,
-            "url": "https://cdn.modrinth.com/data/pb6jwG0t/versions/NiZhIsOt/cobblemon_spawn_alerts-fabric-1.13.2.jar",
-            "MD5": "b6cd4f4b4c4af325c965dc083d5874b2"
-          }
-        },
-        {
           "id": "com.cobblemon.mod:cobblemon:1.8.4+1.21.1@jar",
           "name": "Cobblemon",
           "type": "FabricMod",
@@ -270,16 +260,6 @@
             "size": 181821,
             "url": "https://cdn.modrinth.com/data/mCT9ubLg/versions/d5ZRSYSV/cobeffectiveness-fabric-0.4.0-beta.1.jar",
             "MD5": "adccec6226eefba246fa3ef08327c7ca"
-          }
-        },
-        {
-          "id": "net.tysontheember:emberstextapi:3.0.5@jar",
-          "name": "Ember's Text API",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 2015793,
-            "url": "https://cdn.modrinth.com/data/OVSg4uGN/versions/O2sEvpan/emberstextapi-fabric-1.21.1-3.0.5.jar",
-            "MD5": "dca5903b2dd62748a6b0aab4e0b45940"
           }
         },
         {
