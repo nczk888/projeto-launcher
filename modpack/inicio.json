@@ -1,0 +1,26 @@
+{
+  "loja": "",
+  "discord": "",
+  "noticias": [
+    {
+      "titulo": "Tela inicial nova",
+      "data": "22/12/2026",
+      "texto": "Agora o jogo abre no menu do Projeto Cobblemon. Clique em Jogar para entrar no servidor. Aqui você também vê quem está online, as novidades e os mods que usamos."
+    },
+    {
+      "titulo": "Dungeons",
+      "data": "22/12/2026",
+      "texto": "Dez dungeons com história, desafios e um chefe no final, para até 4 jogadores. Cada uma tem a sua chave, que cai nas raids. Leve a chave ao Salão das Dungeons e fale com o personagem da entrada."
+    },
+    {
+      "titulo": "Boss",
+      "data": "22/12/2026",
+      "texto": "A cada 3 horas, o servidor inteiro enfrenta o mesmo Pokémon. Quem participa ganha Coroas, que valem itens raros na loja do Boss."
+    },
+    {
+      "titulo": "Batalhas mais rápidas",
+      "data": "22/12/2026",
+      "texto": "As animações das batalhas e das capturas agora passam no dobro da velocidade."
+    }
+  ]
+}
