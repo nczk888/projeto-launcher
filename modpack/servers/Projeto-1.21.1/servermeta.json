@@ -6,7 +6,7 @@
     "description": "Cobblemon 1.8.4 • Fabric 1.21.1",
     "address": "stalling-embrace.tun.ply.gg:57345",
     "mainServer": true,
-    "autoconnect": true,
+    "autoconnect": false,
     "javaOptions": {
       "supported": ">=21",
       "suggestedMajor": 21,

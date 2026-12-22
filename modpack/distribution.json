@@ -10,7 +10,7 @@
       "address": "stalling-embrace.tun.ply.gg:57345",
       "minecraftVersion": "1.21.1",
       "mainServer": true,
-      "autoconnect": true,
+      "autoconnect": false,
       "javaOptions": {
         "supported": ">=21",
         "suggestedMajor": 21,
@@ -233,13 +233,13 @@
           }
         },
         {
-          "id": "br.nick.servermods:cobblemonservermods:1.40.0@jar",
+          "id": "br.nick.servermods:cobblemonservermods:1.41.0@jar",
           "name": "CobblemonServerMods",
           "type": "FabricMod",
           "artifact": {
-            "size": 5715855,
-            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonservermods-1.40.0.jar",
-            "MD5": "5fbec90c0bc3feb3a229bb3fb20eaf01"
+            "size": 6509928,
+            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonservermods-1.41.0.jar",
+            "MD5": "e76faf7aa2e7be28fc73c3603f9ee6a8"
           }
         },
         {
