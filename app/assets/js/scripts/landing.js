@@ -42,6 +42,10 @@ const user_text               = document.getElementById('user_text')
 
 const loggerLanding = LoggerUtil.getLogger('Landing')
 
+// O fundo para de se mexer quando a janela perde o foco, por exemplo com o jogo aberto.
+window.addEventListener('blur', () => document.getElementById('fundoVivo').setAttribute('pausado', ''))
+window.addEventListener('focus', () => document.getElementById('fundoVivo').removeAttribute('pausado'))
+
 /* Launch Progress Wrapper Functions */
 
 /**
@@ -76,7 +80,8 @@ function setLaunchDetails(details){
 function setLaunchPercentage(percent){
     launch_progress.setAttribute('max', 100)
     launch_progress.setAttribute('value', percent)
-    launch_progress_label.innerHTML = percent + '%'
+    // Em 0 e 100 a etapa ainda nao comecou ou ja acabou, entao so o texto aparece.
+    launch_progress_label.textContent = percent > 0 && percent < 100 ? Math.trunc(percent) + '%' : ''
 }
 
 /**
@@ -179,18 +184,32 @@ document.getElementById('avatarOverlay').onclick = async e => {
     })
 }
 
+/**
+ * Endereco da cabeca da skin de um jogador. O UUID da conta pirata (versao 3) nao existe
+ * na Mojang, entao nesse caso a skin e procurada pelo nick.
+ *
+ * @param {string} name O nick do jogador.
+ * @param {string} uuid O UUID do jogador, com ou sem tracos.
+ * @param {number} size O tamanho da imagem em pixels.
+ */
+function headURL(name, uuid, size){
+    const isOriginal = uuid != null && uuid.replace(/-/g, '')[12] === '4'
+    return `https://mc-heads.net/avatar/${encodeURIComponent(isOriginal ? uuid : name)}/${size}`
+}
+
 // Bind selected account
 function updateSelectedAccount(authUser){
-    let username = Lang.queryJS('landing.selectedAccount.noAccountSelected')
-    if(authUser != null){
-        if(authUser.displayName != null){
-            username = authUser.displayName
-        }
-        if(authUser.uuid != null){
-            document.getElementById('avatarContainer').style.backgroundImage = `url('https://mc-heads.net/body/${authUser.uuid}/right')`
-        }
+    const avatar = document.getElementById('avatarContainer')
+    const userType = document.getElementById('user_type')
+    if(authUser == null){
+        user_text.textContent = Lang.queryJS('landing.selectedAccount.noAccountSelected')
+        userType.textContent = ''
+        avatar.style.backgroundImage = ''
+        return
     }
-    user_text.innerHTML = username
+    user_text.textContent = authUser.displayName
+    userType.textContent = Lang.queryJS(`landing.selectedAccount.${authUser.type === 'microsoft' ? 'original' : 'pirata'}`)
+    avatar.style.backgroundImage = `url('${headURL(authUser.displayName, authUser.uuid, 88)}')`
 }
 updateSelectedAccount(ConfigManager.getSelectedAccount())
 
@@ -273,35 +292,59 @@ const refreshMojangStatuses = async function(){
     document.getElementById('mojang_status_icon').style.color = MojangRestAPI.statusToHex(status)
 }
 
-const refreshServerStatus = async (fade = false) => {
+const MAX_FACES = 5
+
+/**
+ * Mostra as cabecas de quem esta online. O servidor pode nao mandar a lista de
+ * jogadores; nesse caso a fileira fica vazia e some.
+ *
+ * @param {{online: number, sample?: {name: string}[]}} players
+ */
+function updateServerFaces(players){
+    const container = document.getElementById('serverFaces')
+    // Ignora linhas que nao sao jogadores, como textos que alguns servidores poem na lista.
+    const known = (players.sample ?? []).filter(({ name }) => /^\w{3,16}$/.test(name)).slice(0, MAX_FACES)
+    const faces = known.map(({ name }) => {
+        const img = document.createElement('img')
+        // Sempre pelo nick: o UUID que vem do servidor pode nao ser o da Mojang.
+        img.src = headURL(name, null, 44)
+        img.title = name
+        img.onerror = () => img.remove()
+        return img
+    })
+    if(faces.length > 0 && players.online > faces.length){
+        const more = document.createElement('span')
+        more.textContent = `+${players.online - faces.length}`
+        faces.push(more)
+    }
+    container.replaceChildren(...faces)
+}
+
+const refreshServerStatus = async () => {
     loggerLanding.info('Refreshing Server Status')
     const serv = (await DistroAPI.getDistribution()).getServerById(ConfigManager.getSelectedServer())
 
-    let pLabel = Lang.queryJS('landing.serverStatus.server')
-    let pVal = Lang.queryJS('landing.serverStatus.offline')
+    let state = 'offline'
+    let pVal = Lang.queryJS('landing.serverStatus.offlineHint')
+    let players = { online: 0 }
 
     try {
 
         const servStat = await getServerStatus(47, serv.hostname, serv.port)
-        console.log(servStat)
-        pLabel = Lang.queryJS('landing.serverStatus.players')
-        pVal = servStat.players.online + '/' + servStat.players.max
+        players = servStat.players
+        pVal = Lang.queryJS('landing.serverStatus.players', { online: players.online, max: players.max })
+        state = 'online'
 
     } catch (err) {
         loggerLanding.warn('Unable to refresh server status, assuming offline.')
         loggerLanding.debug(err)
     }
-    if(fade){
-        $('#server_status_wrapper').fadeOut(250, () => {
-            document.getElementById('landingPlayerLabel').innerHTML = pLabel
-            document.getElementById('player_count').innerHTML = pVal
-            $('#server_status_wrapper').fadeIn(500)
-        })
-    } else {
-        document.getElementById('landingPlayerLabel').innerHTML = pLabel
-        document.getElementById('player_count').innerHTML = pVal
-    }
-    
+
+    document.getElementById('server_status_wrapper').setAttribute('estado', state)
+    document.getElementById('landingPlayerLabel').textContent = Lang.queryJS(`landing.serverStatus.${state}`)
+    document.getElementById('player_count').textContent = pVal
+    updateServerFaces(players)
+
 }
 
 refreshMojangStatuses()
@@ -310,7 +353,7 @@ refreshMojangStatuses()
 // Refresh statuses every hour. The status page itself refreshes every day so...
 let mojangStatusListener = setInterval(() => refreshMojangStatuses(true), 60*60*1000)
 // Set refresh rate to once every 5 minutes.
-let serverStatusListener = setInterval(() => refreshServerStatus(true), 300000)
+let serverStatusListener = setInterval(() => refreshServerStatus(), 300000)
 
 /**
  * Shows an error overlay, toggles off the launch area.
@@ -688,79 +731,6 @@ const newsNavigationStatus          = document.getElementById('newsNavigationSta
 const newsArticleContentScrollable  = document.getElementById('newsArticleContentScrollable')
 const nELoadSpan                    = document.getElementById('nELoadSpan')
 
-// News slide caches.
-let newsActive = false
-let newsGlideCount = 0
-
-/**
- * Show the news UI via a slide animation.
- * 
- * @param {boolean} up True to slide up, otherwise false. 
- */
-function slide_(up){
-    const lCUpper = document.querySelector('#landingContainer > #upper')
-    const lCLLeft = document.querySelector('#landingContainer > #lower > #left')
-    const lCLCenter = document.querySelector('#landingContainer > #lower > #center')
-    const lCLRight = document.querySelector('#landingContainer > #lower > #right')
-    const newsBtn = document.querySelector('#landingContainer > #lower > #center #content')
-    const landingContainer = document.getElementById('landingContainer')
-    const newsContainer = document.querySelector('#landingContainer > #newsContainer')
-
-    newsGlideCount++
-
-    if(up){
-        lCUpper.style.top = '-200vh'
-        lCLLeft.style.top = '-200vh'
-        lCLCenter.style.top = '-200vh'
-        lCLRight.style.top = '-200vh'
-        newsBtn.style.top = '130vh'
-        newsContainer.style.top = '0px'
-        //date.toLocaleDateString('en-US', {month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: 'numeric'})
-        //landingContainer.style.background = 'rgba(29, 29, 29, 0.55)'
-        landingContainer.style.background = 'rgba(0, 0, 0, 0.50)'
-        setTimeout(() => {
-            if(newsGlideCount === 1){
-                lCLCenter.style.transition = 'none'
-                newsBtn.style.transition = 'none'
-            }
-            newsGlideCount--
-        }, 2000)
-    } else {
-        setTimeout(() => {
-            newsGlideCount--
-        }, 2000)
-        landingContainer.style.background = null
-        lCLCenter.style.transition = null
-        newsBtn.style.transition = null
-        newsContainer.style.top = '100%'
-        lCUpper.style.top = '0px'
-        lCLLeft.style.top = '0px'
-        lCLCenter.style.top = '0px'
-        lCLRight.style.top = '0px'
-        newsBtn.style.top = '10px'
-    }
-}
-
-// Bind news button.
-document.getElementById('newsButton').onclick = () => {
-    // Toggle tabbing.
-    if(newsActive){
-        $('#landingContainer *').removeAttr('tabindex')
-        $('#newsContainer *').attr('tabindex', '-1')
-    } else {
-        $('#landingContainer *').attr('tabindex', '-1')
-        $('#newsContainer, #newsContainer *, #lower, #lower #center *').removeAttr('tabindex')
-        if(newsAlertShown){
-            $('#newsButtonAlert').fadeOut(2000)
-            newsAlertShown = false
-            ConfigManager.setNewsCacheDismissed(true)
-            ConfigManager.save()
-        }
-    }
-    slide_(!newsActive)
-    newsActive = !newsActive
-}
-
 // Array to store article meta.
 let newsArr = null
 
@@ -941,30 +911,6 @@ async function initNews(){
 
 
 }
-
-/**
- * Add keyboard controls to the news UI. Left and right arrows toggle
- * between articles. If you are on the landing page, the up arrow will
- * open the news UI.
- */
-document.addEventListener('keydown', (e) => {
-    if(newsActive){
-        if(e.key === 'ArrowRight' || e.key === 'ArrowLeft'){
-            document.getElementById(e.key === 'ArrowRight' ? 'newsNavigateRight' : 'newsNavigateLeft').click()
-        }
-        // Interferes with scrolling an article using the down arrow.
-        // Not sure of a straight forward solution at this point.
-        // if(e.key === 'ArrowDown'){
-        //     document.getElementById('newsButton').click()
-        // }
-    } else {
-        if(getCurrentView() === VIEWS.landing){
-            if(e.key === 'ArrowUp'){
-                document.getElementById('newsButton').click()
-            }
-        }
-    }
-})
 
 /**
  * Display a news article on the UI.
