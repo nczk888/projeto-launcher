@@ -156,6 +156,13 @@ failureTitle = "Erro ao abrir o jogo"
 failureText = "Veja o console (CTRL + Shift + i) para detalhes."
 okay = "Ok"
 
+[js.landing.launcherUpdate]
+button = "ATUALIZAR"
+downloading = "Baixando launcher"
+installing = "Reiniciando..."
+gameOpenTitle = "Feche o jogo primeiro"
+gameOpenText = "O launcher precisa fechar e abrir de novo para atualizar. Feche o Minecraft e clique em ATUALIZAR."
+
 [js.landing.selectedAccount]
 noAccountSelected = "Nenhuma conta"
 original = "Conta original"

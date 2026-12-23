@@ -39,7 +39,13 @@ webFrame.setVisualZoomLevelLimits(1, 1)
 let updateCheckListener
 if(!isDev){
     ipcRenderer.on('autoUpdateNotification', (event, arg, info) => {
+        // No Mac a versao nova e baixada a mao, entao o botao nao muda.
+        if(process.platform !== 'darwin'){
+            onLauncherUpdateEvent(arg, info)
+        }
         switch(arg){
+            case 'download-progress':
+                break
             case 'checking-for-update':
                 loggerAutoUpdater.info('Checking for update..')
                 settingsUpdateButtonStatus(Lang.queryJS('uicore.autoUpdate.checkingForUpdateButton'), true)
@@ -57,9 +63,7 @@ if(!isDev){
             case 'update-downloaded':
                 loggerAutoUpdater.info('Update ' + info.version + ' ready to be installed.')
                 settingsUpdateButtonStatus(Lang.queryJS('uicore.autoUpdate.installNowButton'), false, () => {
-                    if(!isDev){
-                        ipcRenderer.send('autoUpdateAction', 'installUpdateNow')
-                    }
+                    installLauncherUpdate()
                 })
                 showUpdateUI(info)
                 break

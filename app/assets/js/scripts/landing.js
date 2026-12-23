@@ -48,19 +48,118 @@ window.addEventListener('focus', () => document.getElementById('fundoVivo').remo
 
 /* Launch Progress Wrapper Functions */
 
+// Situacao da atualizacao do launcher: null (nenhuma), 'downloading', 'ready' ou 'installing'.
+let launcherUpdate = null
+let launcherUpdateVersion = null
+let launcherUpdatePercent = 0
+let launcherUpdateWatchdog = null
+// Tempo sem o download andar ate liberar o JOGAR de novo.
+const LAUNCHER_UPDATE_STALL = 60000
+
+let launchInProgress = false
+let launchEnabled = true
+
+/**
+ * Mostra o botao ou a barra. Abrir o jogo tem prioridade; depois vem a atualizacao do launcher.
+ */
+function renderLaunchArea(){
+    const updating = !launchInProgress && (launcherUpdate === 'downloading' || launcherUpdate === 'installing')
+    if(updating){
+        const installing = launcherUpdate === 'installing'
+        setLaunchDetails(Lang.queryJS(`landing.launcherUpdate.${launcherUpdate}`))
+        setLaunchPercentage(installing ? 100 : launcherUpdatePercent)
+    }
+    const showBar = launchInProgress || updating
+    launch_details.style.display = showBar ? 'flex' : 'none'
+    launch_content.style.display = showBar ? 'none' : 'inline-flex'
+
+    const button = document.getElementById('launch_button')
+    const ready = launcherUpdate === 'ready'
+    button.textContent = ready ? Lang.queryJS('landing.launcherUpdate.button') : Lang.queryEJS('landing.launchButton')
+    button.disabled = !ready && !launchEnabled
+}
+
+/**
+ * Muda a situacao da atualizacao do launcher. Enquanto houver uma, o JOGAR nao aparece.
+ *
+ * @param {string | null} state A nova situacao.
+ * @param {number} percent Porcentagem baixada.
+ */
+function setLauncherUpdate(state, percent = 0){
+    clearTimeout(launcherUpdateWatchdog)
+    launcherUpdate = state
+    launcherUpdatePercent = percent
+    if(state === 'downloading'){
+        launcherUpdateWatchdog = setTimeout(() => {
+            loggerLanding.warn('Launcher update download stalled, allowing play.')
+            setLauncherUpdate(null)
+        }, LAUNCHER_UPDATE_STALL)
+    }
+    renderLaunchArea()
+}
+
+/**
+ * Recebe os avisos do electron-updater (ver uicore.js).
+ *
+ * @param {string} event O nome do aviso.
+ * @param {Object} info Os dados do aviso.
+ */
+function onLauncherUpdateEvent(event, info){
+    switch(event){
+        case 'update-available':
+            // A checagem se repete a cada 30 minutos, tambem com a versao ja baixada.
+            if(launcherUpdate !== 'installing' && (launcherUpdate !== 'ready' || launcherUpdateVersion !== info.version)){
+                launcherUpdateVersion = info.version
+                setLauncherUpdate('downloading')
+            }
+            break
+        case 'download-progress':
+            if(launcherUpdate !== 'ready' && launcherUpdate !== 'installing'){
+                setLauncherUpdate('downloading', info.percent)
+            }
+            break
+        case 'update-downloaded':
+            launcherUpdateVersion = info.version
+            if(launcherUpdate !== 'installing'){
+                setLauncherUpdate('ready')
+            }
+            break
+        case 'realerror':
+            // Uma checagem que falha nao desfaz uma versao ja baixada.
+            if(launcherUpdate === 'downloading' || launcherUpdate === 'installing'){
+                setLauncherUpdate(null)
+            }
+            break
+    }
+}
+
+/**
+ * Instala a versao baixada e reabre o launcher. Fechar o launcher pode fechar o jogo,
+ * entao com o jogo aberto so avisa.
+ */
+function installLauncherUpdate(){
+    if(launchInProgress || (proc != null && proc.exitCode == null && proc.signalCode == null)){
+        setOverlayContent(
+            Lang.queryJS('landing.launcherUpdate.gameOpenTitle'),
+            Lang.queryJS('landing.launcherUpdate.gameOpenText'),
+            Lang.queryJS('landing.launch.okay')
+        )
+        setOverlayHandler(null)
+        toggleOverlay(true)
+        return
+    }
+    setLauncherUpdate('installing')
+    ipcRenderer.send('autoUpdateAction', 'installUpdateNow')
+}
+
 /**
  * Show/hide the loading area.
  * 
  * @param {boolean} loading True if the loading area should be shown, otherwise false.
  */
 function toggleLaunchArea(loading){
-    if(loading){
-        launch_details.style.display = 'flex'
-        launch_content.style.display = 'none'
-    } else {
-        launch_details.style.display = 'none'
-        launch_content.style.display = 'inline-flex'
-    }
+    launchInProgress = loading
+    renderLaunchArea()
 }
 
 /**
@@ -100,7 +199,8 @@ function setDownloadPercentage(percent){
  * @param {boolean} val True to enable, false to disable.
  */
 function setLaunchEnabled(val){
-    document.getElementById('launch_button').disabled = !val
+    launchEnabled = val
+    renderLaunchArea()
 }
 
 /**
@@ -138,6 +238,10 @@ async function confirmSelectedNick(){
 
 // Bind launch button
 document.getElementById('launch_button').addEventListener('click', async e => {
+    if(launcherUpdate === 'ready'){
+        installLauncherUpdate()
+        return
+    }
     loggerLanding.info('Launching game..')
     try {
         setLaunchEnabled(false)
