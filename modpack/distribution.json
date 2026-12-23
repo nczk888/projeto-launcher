@@ -363,6 +363,16 @@
           }
         },
         {
+          "id": "generated.fabricmod:projeto_textos:1.0.0@jar",
+          "name": "Projeto Cobblemon - Textos",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 956,
+            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/projeto-textos-1.0.0.jar",
+            "MD5": "8616c4ffa31dc29527ed00347a572eb4"
+          }
+        },
+        {
           "id": "generated.fabricmod:projetomapa:1.1.0@jar",
           "name": "Mapa do Survival (Projeto Cobblemon)",
           "type": "FabricMod",
