@@ -98,10 +98,48 @@ function setLaunchEnabled(val){
     document.getElementById('launch_button').disabled = !val
 }
 
+/**
+ * Avisa antes de abrir o jogo quando a conta pirata usa o nick de uma conta original.
+ *
+ * @returns {Promise.<boolean>} true para abrir o jogo, false se o jogador foi trocar o nick.
+ */
+async function confirmSelectedNick(){
+    const warning = await AuthManager.selectedNickWarning()
+    if(warning == null){
+        return true
+    }
+    return new Promise(resolve => {
+        setOverlayContent(
+            warning.title,
+            warning.desc,
+            Lang.queryJS('auth.offline.changeNick'),
+            Lang.queryJS('auth.offline.playAnyway')
+        )
+        setOverlayHandler(async () => {
+            toggleOverlay(false)
+            resolve(false)
+            await prepareSettings()
+            switchView(getCurrentView(), VIEWS.settings, 500, 500, () => {
+                settingsNavItemListener(document.getElementById('settingsNavAccount'), false)
+            })
+        })
+        setDismissHandler(() => {
+            toggleOverlay(false)
+            resolve(true)
+        })
+        toggleOverlay(true, true)
+    })
+}
+
 // Bind launch button
 document.getElementById('launch_button').addEventListener('click', async e => {
     loggerLanding.info('Launching game..')
     try {
+        setLaunchEnabled(false)
+        const nickOk = await confirmSelectedNick().finally(() => setLaunchEnabled(true))
+        if(!nickOk){
+            return
+        }
         const server = (await DistroAPI.getDistribution()).getServerById(ConfigManager.getSelectedServer())
         const jExe = ConfigManager.getJavaExecutable(ConfigManager.getSelectedServer())
         if(jExe == null){

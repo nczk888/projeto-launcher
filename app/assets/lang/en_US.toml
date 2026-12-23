@@ -346,3 +346,7 @@ unknownErrorDesc = "An unknown error has occurred. Please see the console for de
 [js.auth.offline]
 invalidNickTitle = "Invalid Nickname"
 invalidNickDesc = "Use 3 to 16 characters: letters, numbers and _."
+premiumNickTitle = "This Nickname Is Already Taken"
+premiumNickDesc = "The nickname <strong>{nick}</strong> belongs to an official Minecraft account, so the server will refuse to let you in as an offline player.<br><br>Change your nickname (for example, add a number). If the official account is yours, log in with Microsoft."
+changeNick = "Change Nickname"
+playAnyway = "Play Anyway"

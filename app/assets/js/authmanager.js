@@ -140,7 +140,7 @@ function mojangErrorDisplayable(errorCode) {
  * @returns {Promise.<Object>} Promise which resolves the resolved authenticated account object.
  */
 /**
- * Conta pirata (offline). Nao fala com nenhum servidor: gera o UUID offline
+ * Conta pirata (offline). So consulta a Mojang para recusar nick original; gera o UUID offline
  * do Minecraft (UUID v3 de "OfflinePlayer:<nick>") e salva a conta localmente.
  * A senha do jogador e feita dentro do servidor (/register e /login).
  */
@@ -151,6 +151,49 @@ function offlineUUID(username) {
     return hash.toString('hex')
 }
 
+/**
+ * Diz se o nick pertence a uma conta original (Microsoft). O servidor exige o
+ * login original desses nicks, entao um pirata nao consegue entrar com eles.
+ * Se a Mojang nao responder, devolve false para nao travar o jogador.
+ *
+ * @param {string} nick O nick a consultar.
+ * @returns {Promise.<boolean>}
+ */
+async function isPremiumNick(nick) {
+    try {
+        const res = await fetch(`https://api.mojang.com/users/profiles/minecraft/${encodeURIComponent(nick)}`, {
+            signal: AbortSignal.timeout(5000)
+        })
+        if(res.status !== 200) {
+            return false
+        }
+        return !!(await res.json()).id
+    } catch(err) {
+        log.warn('Nao deu para consultar o nick na Mojang.', err)
+        return false
+    }
+}
+
+function premiumNickDisplayable(nick) {
+    return {
+        title: Lang.queryJS('auth.offline.premiumNickTitle'),
+        desc: Lang.queryJS('auth.offline.premiumNickDesc', { nick })
+    }
+}
+
+/**
+ * Aviso para a conta selecionada, se for pirata com nick de conta original.
+ *
+ * @returns {Promise.<Object|null>} Titulo e texto do aviso, ou null se estiver tudo certo.
+ */
+exports.selectedNickWarning = async function() {
+    const current = ConfigManager.getSelectedAccount()
+    if(current == null || current.type === 'microsoft') {
+        return null
+    }
+    return await isPremiumNick(current.username) ? premiumNickDisplayable(current.username) : null
+}
+
 exports.addMojangAccount = async function(username) {
     const nick = (username || '').trim()
     if(!/^[A-Za-z0-9_]{3,16}$/.test(nick)) {
@@ -158,6 +201,9 @@ exports.addMojangAccount = async function(username) {
             title: Lang.queryJS('auth.offline.invalidNickTitle'),
             desc: Lang.queryJS('auth.offline.invalidNickDesc')
         })
+    }
+    if(await isPremiumNick(nick)) {
+        return Promise.reject(premiumNickDisplayable(nick))
     }
     const uuid = offlineUUID(nick)
     const ret = ConfigManager.addMojangAuthAccount(uuid, '0', nick, nick)

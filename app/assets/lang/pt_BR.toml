@@ -313,3 +313,7 @@ unknownDesc = "Aconteceu um erro desconhecido. Veja o console para detalhes."
 [js.auth.offline]
 invalidNickTitle = "Nick inválido"
 invalidNickDesc = "Use de 3 a 16 caracteres: letras, números e _."
+premiumNickTitle = "Esse nick já está em uso"
+premiumNickDesc = "O nick <strong>{nick}</strong> é de uma conta original do Minecraft, então o servidor vai recusar a sua entrada como pirata.<br><br>Troque seu nick (por exemplo, acrescente um número). Se a conta original for sua, entre com a Microsoft."
+changeNick = "Trocar nick"
+playAnyway = "Jogar mesmo assim"
