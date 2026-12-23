@@ -233,13 +233,13 @@
           }
         },
         {
-          "id": "br.nick.servermods:cobblemonservermods:1.44.0@jar",
+          "id": "br.nick.servermods:cobblemonservermods:1.45.0@jar",
           "name": "CobblemonServerMods",
           "type": "FabricMod",
           "artifact": {
-            "size": 6591048,
-            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonservermods-1.44.0.jar",
-            "MD5": "f69d53b21df7229bf405c37f743705a6"
+            "size": 6592927,
+            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonservermods-1.45.0.jar",
+            "MD5": "c47b24ba59e43007df7936f89036a7af"
           }
         },
         {
@@ -363,13 +363,13 @@
           }
         },
         {
-          "id": "generated.fabricmod:projetomapa:1.0.0@jar",
+          "id": "generated.fabricmod:projetomapa:1.1.0@jar",
           "name": "Mapa do Survival (Projeto Cobblemon)",
           "type": "FabricMod",
           "artifact": {
-            "size": 6428055,
-            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/projetomapa-1.0.0.jar",
-            "MD5": "56192788bf10fdfab7cedcd58792ce7f"
+            "size": 8512138,
+            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/projetomapa-1.1.0.jar",
+            "MD5": "dfa9393e480867319824285eda63e6fe"
           }
         },
         {
