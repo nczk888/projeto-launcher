@@ -233,13 +233,13 @@
           }
         },
         {
-          "id": "br.nick.servermods:cobblemonservermods:1.46.1@jar",
+          "id": "br.nick.servermods:cobblemonservermods:1.47.1@jar",
           "name": "CobblemonServerMods",
           "type": "FabricMod",
           "artifact": {
-            "size": 6611916,
-            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonservermods-1.46.1.jar",
-            "MD5": "38a14e6ca41f4c651da0646be6b7ebb5"
+            "size": 6655145,
+            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonservermods-1.47.1.jar",
+            "MD5": "0f86879e7d48b4e9df3c6572b9195e17"
           }
         },
         {
