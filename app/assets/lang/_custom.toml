@@ -4,8 +4,9 @@
 title = "Projeto Cobblemon"
 
 [ejs.landing]
-# Coloque aqui o endereco completo (https://...). Vazio mostra "em breve" e nao abre nada.
-siteURL = ""
+# Enderecos padrao (https://...). Os campos "site" e "discord" do modpack/inicio.json, quando
+# preenchidos, valem mais que estes. Vazio nos dois mostra "em breve" e nao abre nada.
+siteURL = "https://projetocobblemon.com.br"
 discordURL = ""
 
 [ejs.settings]

@@ -46,6 +46,48 @@ const loggerLanding = LoggerUtil.getLogger('Landing')
 window.addEventListener('blur', () => document.getElementById('fundoVivo').setAttribute('pausado', ''))
 window.addEventListener('focus', () => document.getElementById('fundoVivo').removeAttribute('pausado'))
 
+/* Links do topo */
+
+const HOME_INFO_URL = 'https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/inicio.json'
+
+/**
+ * Coloca o endereco num botao do topo. Sem endereco, ele mostra "em breve" e nao abre nada.
+ *
+ * @param {string} id O id do botao.
+ * @param {string[]} urls Os enderecos possiveis; vale o primeiro https valido.
+ */
+function setTopLink(id, ...urls){
+    const link = document.getElementById(id)
+    const url = urls.find(u => typeof u === 'string' && URL.canParse(u) && new URL(u).protocol === 'https:')
+    if(url != null){
+        link.href = url
+    } else {
+        link.removeAttribute('href')
+    }
+}
+
+/**
+ * Mostra os enderecos padrao e depois os do modpack/inicio.json, para trocar um link
+ * sem lancar outra versao do launcher.
+ */
+async function loadTopLinks(){
+    const apply = info => {
+        setTopLink('siteLink', info?.site, Lang.queryEJS('landing.siteURL'))
+        setTopLink('discordLink', info?.discord, Lang.queryEJS('landing.discordURL'))
+    }
+    apply(null)
+    try {
+        const res = await fetch(HOME_INFO_URL, { cache: 'no-store', signal: AbortSignal.timeout(10000) })
+        if(!res.ok){
+            throw new Error(`HTTP ${res.status}`)
+        }
+        apply(await res.json())
+    } catch(err) {
+        loggerLanding.warn('Unable to load links, using the defaults.', err)
+    }
+}
+loadTopLinks()
+
 /* Launch Progress Wrapper Functions */
 
 // Situacao da atualizacao do launcher: null (nenhuma), 'downloading', 'ready' ou 'installing'.

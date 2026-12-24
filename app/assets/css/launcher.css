@@ -2533,8 +2533,11 @@ body:has(#landingContainer:not([style*="display: none"])) #frameTitleText {
     font-weight: 500;
     color: #8d98ad;
 }
-.topoLinkEmBreve {
-    cursor: default;
+.topoLink[href] {
+    cursor: pointer;
+}
+.topoLink[href] small {
+    display: none;
 }
 .ico {
     width: 18px;
@@ -2555,8 +2558,8 @@ body:has(#landingContainer:not([style*="display: none"])) #frameTitleText {
     outline: none;
     transition: background 0.2s ease;
 }
-a.topoLink:hover,
-a.topoLink:focus-visible,
+.topoLink[href]:hover,
+.topoLink[href]:focus-visible,
 #settingsMediaButton:hover,
 #settingsMediaButton:focus-visible {
     background: rgba(255, 255, 255, 0.18);
