@@ -7,7 +7,7 @@ repo\lib\org\ow2\asm\asm-tree\9.10.1\asm-tree-9.10.1.jar
 repo\lib\org\ow2\asm\asm-util\9.10.1\asm-util-9.10.1.jar
 repo\lib\net\fabricmc\sponge-mixin\0.17.5+mixin.0.8.7\sponge-mixin-0.17.5+mixin.0.8.7.jar
 repo\lib\net\fabricmc\intermediary\1.21.1\intermediary-1.21.1.jar
-servers\Projeto-1.21.1\fabricmods\required\cobblemonservermods-1.58.7.jar
+servers\Projeto-1.21.1\fabricmods\required\cobblemonservermods-1.58.9.jar
 servers\Projeto-1.21.1\fabricmods\required\projeto-textos-1.0.0.jar
 servers\Projeto-1.21.1\fabricmods\required\projetomapa-1.1.0.jar
 servers\Projeto-1.21.1\fabricmods\required\territoria-fabric-1.2.0.jar
