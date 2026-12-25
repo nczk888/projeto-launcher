@@ -243,23 +243,23 @@
           }
         },
         {
-          "id": "com.rize2knight:cobblemonrizetweaks:1.2.3+nk1@jar",
+          "id": "com.rize2knight:cobblemonrizetweaks:1.2.3+nk2@jar",
           "name": "CobblemonRIzeTweaks",
           "type": "FabricMod",
           "artifact": {
-            "size": 81846,
-            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonRIzetweaks-1.2.3-nk1.jar",
-            "MD5": "fc3e65e9ebfa9bef6c80a43bf5f143d4"
+            "size": 81849,
+            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonRIzetweaks-1.2.3-nk2.jar",
+            "MD5": "ccffcfc235e4e5bd00f3e6f1ca16effe"
           }
         },
         {
-          "id": "br.nick.servermods:cobblemonservermods:1.65.0@jar",
+          "id": "br.nick.servermods:cobblemonservermods:1.65.3@jar",
           "name": "CobblemonServerMods",
           "type": "FabricMod",
           "artifact": {
-            "size": 8334871,
-            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonservermods-1.65.0.jar",
-            "MD5": "cf95fd97501ce065fb16a550f952d46b"
+            "size": 8335781,
+            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonservermods-1.65.3.jar",
+            "MD5": "3a0a93597f736466585a5ce12f223053"
           }
         },
         {
