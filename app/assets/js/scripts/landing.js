@@ -74,6 +74,7 @@ async function loadTopLinks(){
     const apply = info => {
         setTopLink('siteLink', info?.site, Lang.queryEJS('landing.siteURL'))
         setTopLink('discordLink', info?.discord, Lang.queryEJS('landing.discordURL'))
+        setTopLink('tiktokLink', info?.tiktok, Lang.queryEJS('landing.tiktokURL'))
     }
     apply(null)
     try {
@@ -278,6 +279,18 @@ async function confirmSelectedNick(){
     })
 }
 
+/**
+ * Confere a conta antes de abrir o jogo. O login da Microsoft vence em 24 horas e so era
+ * renovado ao abrir o launcher; com ele aberto por mais tempo, o jogo abria com o login
+ * vencido e o servidor recusava a conta original. Se nao der para renovar,
+ * validateSelectedAccount mostra o aviso para entrar de novo.
+ *
+ * @returns {Promise.<boolean>} true para abrir o jogo.
+ */
+async function confirmSelectedAccount(){
+    return await confirmSelectedNick() && await validateSelectedAccount() === true
+}
+
 // Bind launch button
 document.getElementById('launch_button').addEventListener('click', async e => {
     if(launcherUpdate === 'ready'){
@@ -287,8 +300,8 @@ document.getElementById('launch_button').addEventListener('click', async e => {
     loggerLanding.info('Launching game..')
     try {
         setLaunchEnabled(false)
-        const nickOk = await confirmSelectedNick().finally(() => setLaunchEnabled(true))
-        if(!nickOk){
+        const accountOk = await confirmSelectedAccount().finally(() => setLaunchEnabled(true))
+        if(!accountOk){
             return
         }
         const server = (await DistroAPI.getDistribution()).getServerById(ConfigManager.getSelectedServer())

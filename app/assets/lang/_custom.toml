@@ -4,10 +4,11 @@
 title = "Projeto Cobblemon"
 
 [ejs.landing]
-# Enderecos padrao (https://...). Os campos "site" e "discord" do modpack/inicio.json, quando
-# preenchidos, valem mais que estes. Vazio nos dois mostra "em breve" e nao abre nada.
+# Enderecos padrao (https://...). Os campos "site", "discord" e "tiktok" do modpack/inicio.json, quando
+# preenchidos, valem mais que estes. Vazio mostra "em breve" e nao abre nada.
 siteURL = "https://projetocobblemon.com.br"
 discordURL = ""
+tiktokURL = "https://www.tiktok.com/@projetocobblemon"
 
 [ejs.settings]
 sourceGithubLink = "https://github.com/nczk888/projeto-launcher"
