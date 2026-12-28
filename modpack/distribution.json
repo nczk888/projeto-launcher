@@ -253,13 +253,13 @@
           }
         },
         {
-          "id": "br.nick.servermods:cobblemonservermods:1.74.0@jar",
+          "id": "br.nick.servermods:cobblemonservermods:1.75.0@jar",
           "name": "CobblemonServerMods",
           "type": "FabricMod",
           "artifact": {
-            "size": 8808347,
-            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonservermods-1.74.0.jar",
-            "MD5": "39f4138d502e7307d7f88a46b47508fa"
+            "size": 8819258,
+            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonservermods-1.75.0.jar",
+            "MD5": "f786c36b4ca1099baf49ed12c917ebba"
           }
         },
         {
@@ -423,13 +423,13 @@
           }
         },
         {
-          "id": "br.nick.baus:projeto_baus:1.0.0@jar",
+          "id": "br.nick.baus:projeto_baus:1.0.1@jar",
           "name": "Projeto Baús",
           "type": "FabricMod",
           "artifact": {
-            "size": 15578,
-            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/projeto-baus-1.0.0.jar",
-            "MD5": "79e57076d86d437f8676e07947ec89a8"
+            "size": 15670,
+            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/projeto-baus-1.0.1.jar",
+            "MD5": "eb097cb5d9911582c4b0556bafcb053d"
           }
         },
         {
