@@ -253,13 +253,13 @@
           }
         },
         {
-          "id": "br.nick.servermods:cobblemonservermods:1.65.4@jar",
+          "id": "br.nick.servermods:cobblemonservermods:1.68.0@jar",
           "name": "CobblemonServerMods",
           "type": "FabricMod",
           "artifact": {
-            "size": 8338390,
-            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonservermods-1.65.4.jar",
-            "MD5": "4e9089885a0f47dfdb770904334409e1"
+            "size": 8563464,
+            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonservermods-1.68.0.jar",
+            "MD5": "c04c5e15b0d4af60d998e63d631cb363"
           }
         },
         {
@@ -330,6 +330,16 @@
             "size": 669054,
             "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar",
             "MD5": "9b5f2f398b2cd7a69003386b589b62f3"
+          }
+        },
+        {
+          "id": "generated.fabricmod:iris:1.8.14-beta.1+mc1.21.1@jar",
+          "name": "Iris",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2791343,
+            "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/bAo1Qhte/iris-fabric-1.8.14-beta.1%2Bmc1.21.1.jar",
+            "MD5": "4399f0c3edfe2af7f61db3725fe5c751"
           }
         },
         {
@@ -410,6 +420,16 @@
             "size": 821382,
             "url": "https://cdn.modrinth.com/data/yFqR0DNc/versions/uWiIETYV/SimpleTMs-fabric-2.3.3.jar",
             "MD5": "9a9d474ca102e1d04fa89926fa837896"
+          }
+        },
+        {
+          "id": "net.caffeinemc.mods:sodium:0.8.13+mc1.21.1@jar",
+          "name": "Sodium",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1574609,
+            "url": "https://cdn.modrinth.com/data/AANobbMI/versions/SMxNOGZ6/sodium-fabric-0.8.13%2Bmc1.21.1.jar",
+            "MD5": "5d9c08eefe9ea23cd5201e93332e3450"
           }
         },
         {
