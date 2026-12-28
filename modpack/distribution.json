@@ -253,13 +253,13 @@
           }
         },
         {
-          "id": "br.nick.servermods:cobblemonservermods:1.70.1@jar",
+          "id": "br.nick.servermods:cobblemonservermods:1.74.0@jar",
           "name": "CobblemonServerMods",
           "type": "FabricMod",
           "artifact": {
-            "size": 8616186,
-            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonservermods-1.70.1.jar",
-            "MD5": "f9899274cf1734dc20ac89da60746637"
+            "size": 8808347,
+            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonservermods-1.74.0.jar",
+            "MD5": "39f4138d502e7307d7f88a46b47508fa"
           }
         },
         {
@@ -343,6 +343,16 @@
           }
         },
         {
+          "id": "mezz.jei:jei:19.76.1.484@jar",
+          "name": "Just Enough Items",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 7141160,
+            "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/VCxABAyw/jei-1.21.1-fabric-19.76.1.484.jar",
+            "MD5": "f8e558c2396a2171e3119846e79cc9f8"
+          }
+        },
+        {
           "id": "dev.matthiesen.matthiesen_core.fabric.core:matthiesen_core:2.0.2@jar",
           "name": "Matthiesen Core",
           "type": "FabricMod",
@@ -360,6 +370,26 @@
             "size": 20276173,
             "url": "https://cdn.modrinth.com/data/SszvX85I/versions/ZyP6pGGc/mega_showdown-fabric-1.4%2B1.8.4%2B1.21.1-release.jar",
             "MD5": "8166d75d33ab30145463266f611855f7"
+          }
+        },
+        {
+          "id": "net.mezzdev.config:mezz_config:0.7.6@jar",
+          "name": "MezzConfig",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 395153,
+            "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/PX8ilsBA/mezz_config-1.21.1-fabric-0.7.6.jar",
+            "MD5": "0a956e743ec98e21f792f99cd69f1404"
+          }
+        },
+        {
+          "id": "yalter.mousetweaks:mousetweaks:2.26@jar",
+          "name": "Mouse Tweaks",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 75984,
+            "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/ylmBQ38A/MouseTweaks-fabric-mc1.21-2.26.jar",
+            "MD5": "1d39ead1641ef522bc7ae92383f21da8"
           }
         },
         {
@@ -390,6 +420,16 @@
             "size": 437240,
             "url": "https://cdn.modrinth.com/data/XoK0D7K2/versions/zqNnEOQs/pokebadges-fabric-2.1.2.jar",
             "MD5": "a25e84e3472dd5b9c2cde186bfaf242f"
+          }
+        },
+        {
+          "id": "br.nick.baus:projeto_baus:1.0.0@jar",
+          "name": "Projeto Baús",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 15578,
+            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/projeto-baus-1.0.0.jar",
+            "MD5": "79e57076d86d437f8676e07947ec89a8"
           }
         },
         {
@@ -460,6 +500,26 @@
             "size": 5389009,
             "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/qhaeuCW2/voicechat-fabric-1.21.1-2.6.28.jar",
             "MD5": "7c8f4430f9407996d908f868332415a4"
+          }
+        },
+        {
+          "id": "dev.isxander.yacl3.platform:yet_another_config_lib_v3:3.8.2+1.21.1-fabric@jar",
+          "name": "YetAnotherConfigLib",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1131265,
+            "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/o3cDn8Vp/yet_another_config_lib_v3-3.8.2%2B1.21.1-fabric.jar",
+            "MD5": "aadf11f5a793296be7c195e1ca388492"
+          }
+        },
+        {
+          "id": "dev.isxander:zoomify:2.15.2+1.21.1@jar",
+          "name": "Zoomify",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 872937,
+            "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/6jrMC48Z/zoomify-2.15.2%2B1.21.1.jar",
+            "MD5": "e3beea86fba08bffe61ccad28df6c676"
           }
         }
       ]

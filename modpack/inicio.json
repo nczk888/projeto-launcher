@@ -3,6 +3,41 @@
   "discord": "https://discord.gg/xSfRWdKZsP",
   "noticias": [
     {
+      "titulo": "PokéNav e Pokédex novas",
+      "data": "28/12/2026",
+      "texto": "Quer achar um Pokémon? Abra a PokéNav, pesquise o nome e veja onde ele nasce, em que horário e com que chance. A aba Aqui perto mostra só o que pode nascer onde você está. Na Pokédex, todo Pokémon que você já viu agora mostra todas as informações."
+    },
+    {
+      "titulo": "Selvagens do seu tamanho",
+      "data": "28/12/2026",
+      "texto": "Os Pokémon selvagens agora acompanham o Pokémon mais forte do seu time: a maioria aparece perto do Level dele, com alguns mais fracos e outros mais fortes. Lendários, míticos, Ultra Beasts e Paradox não nascem mais na natureza, e o shiny ficou mais raro."
+    },
+    {
+      "titulo": "Boss e dungeons",
+      "data": "28/12/2026",
+      "texto": "Agora dá para entrar na luta mirando em qualquer parte do corpo do chefe, com o Pokémon que você escolheu. A Loja das Coroas ganhou um atendente do outro lado da arena do Boss, uma tela nova e novos preços."
+    },
+    {
+      "titulo": "Cadeado nos baús",
+      "data": "28/12/2026",
+      "texto": "Dentro da cidade, os seus baús, barris e shulkers têm um botão de cadeado. Um clique tranca, e só você abre. Com o botão direito, você escolhe os amigos que também podem usar. Cada jogador pode trancar até 30."
+    },
+    {
+      "titulo": "Baús organizados com um clique",
+      "data": "28/12/2026",
+      "texto": "Os baús, barris, shulkers e a mochila ganharam o botão Organizar. Também dá para aproximar a visão com a tecla C, mover vários itens arrastando com Shift e ver as receitas ao lado do inventário. O R agora só solta o Pokémon, sem conflito com os shaders. Nas raids, o mouse aparece com a tecla B."
+    },
+    {
+      "titulo": "Rotom Phone e drops",
+      "data": "28/12/2026",
+      "texto": "Warps, passe, missões e tickets de raid ficam em quadradinhos, com menos rolagem, e o /dungeon leva direto ao salão. Ao vencer um selvagem, a tela com os itens abre no fim da batalha: clique em Receber. Selvagens não soltam mais fragmentos Tera."
+    },
+    {
+      "titulo": "Também mudou",
+      "data": "28/12/2026",
+      "texto": "Os teleportes levam 5 segundos e cancelam se você se mover. Nas cidades, quem é de fora não colhe as plantações nem usa a máquina de cura. O laser das raids de 1 estrela ficou mais fácil de ver."
+    },
+    {
       "titulo": "Cidades novas",
       "data": "27/12/2026",
       "texto": "Evolua 8 construções com os amigos, até o nível 10. Cada uma dá bônus para todos os membros. Toda semana há 3 metas, com prêmio em dinheiro para quem ajudar. O QG define o terreno, de 10 a 150 chunks. Tudo fica na aba Pesquisa da tela da cidade."
