@@ -3,6 +3,31 @@
   "discord": "https://discord.gg/xSfRWdKZsP",
   "noticias": [
     {
+      "titulo": "Cidades novas",
+      "data": "27/12/2026",
+      "texto": "Evolua 8 construções com os amigos, até o nível 10. Cada uma dá bônus para todos os membros. Toda semana há 3 metas, com prêmio em dinheiro para quem ajudar. O QG define o terreno, de 10 a 150 chunks. Tudo fica na aba Pesquisa da tela da cidade."
+    },
+    {
+      "titulo": "Ranked e torneio",
+      "data": "27/12/2026",
+      "texto": "O app Ranked chegou ao Rotom Phone, com 1v1 e 2v2, todo dia das 17h às 20h. Todo sábado, às 16h, tem torneio 2v2, e o primeiro é dia 02/01. O campeão leva um troféu ao lado do nick e outro para colocar em casa."
+    },
+    {
+      "titulo": "Drops, raids e dungeons",
+      "data": "27/12/2026",
+      "texto": "Os drops aparecem em uma tela com o botão Receber. Se você não receber, eles somem. Raids podem dar a pedra de evolução do tipo do Pokémon, e a cor do laser mostra as estrelas. Nas dungeons, cada Pokémon derrotado pode deixar um item."
+    },
+    {
+      "titulo": "Chat, mapa e PokéNav",
+      "data": "27/12/2026",
+      "texto": "Use /global e /local para trocar de chat. O minimapa mostra os jogadores e os Pokémon por perto. A PokéNav mostra onde nascem os Pokémon que já estão na sua Pokédex."
+    },
+    {
+      "titulo": "Também mudou",
+      "data": "27/12/2026",
+      "texto": "As missões do passe agora são diárias e trocam às 4h. Ao trocar de dono, o Pokémon perde os IVs ganhos com candies e volta aos naturais. Minérios e redstone saíram da loja: agora é minerar."
+    },
+    {
       "titulo": "Tela inicial nova",
       "data": "22/12/2026",
       "texto": "Agora o jogo abre no menu do Projeto Cobblemon. Clique em Jogar para entrar no servidor. Aqui você também vê quem está online, as novidades e os mods que usamos."
