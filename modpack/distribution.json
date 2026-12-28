@@ -7,7 +7,7 @@
       "description": "Cobblemon 1.8.4 • Fabric 1.21.1",
       "icon": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/server-icon.png",
       "version": "1.0.0",
-      "address": "stalling-embrace.tun.ply.gg:57345",
+      "address": "projetocobblemon.com.br",
       "minecraftVersion": "1.21.1",
       "mainServer": true,
       "autoconnect": false,
@@ -253,13 +253,13 @@
           }
         },
         {
-          "id": "br.nick.servermods:cobblemonservermods:1.78.0@jar",
+          "id": "br.nick.servermods:cobblemonservermods:1.78.1@jar",
           "name": "CobblemonServerMods",
           "type": "FabricMod",
           "artifact": {
-            "size": 8855837,
-            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonservermods-1.78.0.jar",
-            "MD5": "02e2899c96f9fe9a39371ce8f5bcf111"
+            "size": 8857793,
+            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonservermods-1.78.1.jar",
+            "MD5": "6929e2b915f5e3829f6b4e8bcdcdc188"
           }
         },
         {
