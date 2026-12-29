@@ -3,6 +3,21 @@
   "discord": "https://discord.gg/xSfRWdKZsP",
   "noticias": [
     {
+      "titulo": "Raids: seu Pokémon volta para a luta",
+      "data": "29/12/2026",
+      "texto": "Quando seu Pokémon cai na raid, ele fica 1 turno fora e volta com a vida cheia. O grupo aguenta 4 quedas: na 5ª, a raid acaba. A raid também começa mais rápido, 5 segundos depois do Começar. E, na ilha das raids, o app Raids do Rotom Phone tem o botão Voltar ao centro."
+    },
+    {
+      "titulo": "Combo de captura: capture, não derrote",
+      "data": "29/12/2026",
+      "texto": "Derrotar o Pokémon da espécie do seu combo agora quebra o combo. Para continuar, capture. Derrotar outra espécie não muda nada."
+    },
+    {
+      "titulo": "Gimmighoul no End e na Dark Forest",
+      "data": "29/12/2026",
+      "texto": "O Gimmighoul de baú agora também pode nascer no End e, mais raro ainda, na Dark Forest. Cada um derrotado dá de 48 a 88 moedas, para você juntar as 999 do Gholdengo."
+    },
+    {
       "titulo": "Nick na cor do VIP e End nos Warps",
       "data": "28/12/2026",
       "texto": "Quem tem VIP agora joga com o nick na cor do seu plano: no TAB, no chat e em cima da cabeça. No Rotom Phone, o app Warps ganhou o botão End, que leva você para lá sem precisar digitar /end."
