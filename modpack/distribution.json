@@ -253,13 +253,23 @@
           }
         },
         {
-          "id": "br.nick.servermods:cobblemonservermods:1.80.15@jar",
+          "id": "name.modid:cobblemon-battle-extras:1.13.47@jar",
+          "name": "Cobblemon Battle Extras",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1520770,
+            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemon-battle-extras-fabric-1.13.47.jar",
+            "MD5": "8b1d5215c1af58921d447dbc36911467"
+          }
+        },
+        {
+          "id": "br.nick.servermods:cobblemonservermods:1.81.1@jar",
           "name": "CobblemonServerMods",
           "type": "FabricMod",
           "artifact": {
-            "size": 8857572,
-            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonservermods-1.80.15.jar",
-            "MD5": "966a70f3b67212d76640d503bbe23110"
+            "size": 8866944,
+            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonservermods-1.81.1.jar",
+            "MD5": "f3b0514ec68591d5f9faf3fc43652e32"
           }
         },
         {
