@@ -263,13 +263,13 @@
           }
         },
         {
-          "id": "br.nick.servermods:cobblemonservermods:1.81.1@jar",
+          "id": "br.nick.servermods:cobblemonservermods:1.81.2@jar",
           "name": "CobblemonServerMods",
           "type": "FabricMod",
           "artifact": {
-            "size": 8866944,
-            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonservermods-1.81.1.jar",
-            "MD5": "f3b0514ec68591d5f9faf3fc43652e32"
+            "size": 8868869,
+            "url": "https://raw.githubusercontent.com/nczk888/projeto-launcher/main/modpack/servers/Projeto-1.21.1/fabricmods/required/cobblemonservermods-1.81.2.jar",
+            "MD5": "f5a51f86db72aa633be715a17db61e90"
           }
         },
         {
@@ -280,16 +280,6 @@
             "size": 1186301,
             "url": "https://cdn.modrinth.com/data/bI8Nt3uA/versions/iETQy9nS/cobblenav-fabric-2.4.4.jar",
             "MD5": "53bb60a1d5ae60962896aa88a73da877"
-          }
-        },
-        {
-          "id": "com.cobeffectiveness:cobeffectiveness:0.4.0-beta.1@jar",
-          "name": "Cobblemon Effectiveness",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 181821,
-            "url": "https://cdn.modrinth.com/data/mCT9ubLg/versions/d5ZRSYSV/cobeffectiveness-fabric-0.4.0-beta.1.jar",
-            "MD5": "adccec6226eefba246fa3ef08327c7ca"
           }
         },
         {
