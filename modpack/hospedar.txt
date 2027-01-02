@@ -9,7 +9,7 @@ repo\lib\net\fabricmc\sponge-mixin\0.17.5+mixin.0.8.7\sponge-mixin-0.17.5+mixin.
 repo\lib\net\fabricmc\intermediary\1.21.1\intermediary-1.21.1.jar
 servers\Projeto-1.21.1\fabricmods\required\cobblemonRIzetweaks-1.2.3-nk2.jar
 servers\Projeto-1.21.1\fabricmods\required\cobblemon-battle-extras-fabric-1.13.47.jar
-servers\Projeto-1.21.1\fabricmods\required\cobblemonservermods-1.81.2.jar
+servers\Projeto-1.21.1\fabricmods\required\cobblemonservermods-1.81.3.jar
 servers\Projeto-1.21.1\fabricmods\required\projeto-baus-1.0.1.jar
 servers\Projeto-1.21.1\fabricmods\required\projeto-textos-1.0.0.jar
 servers\Projeto-1.21.1\fabricmods\required\projetomapa-1.1.0.jar
